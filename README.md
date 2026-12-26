@@ -155,6 +155,8 @@ may occur across different hardware and library versions.
 
 The SQuAD dataset by Rajpurkar and colleagues is CC BY-SA 4.0. The MiniLM model and BERT uncased vocabulary use Apache 2.0. Book excerpts were extracted and normalized for educational use. The deep learning text by Zhang, Lipton, Li and Smola is CC BY-SA 4.0. Think Python by Allen Downey is CC BY-NC 3.0. Introduction to Psychology by Stangor and Walinga is CC BY-NC-SA 4.0 except where noted. See the notebook for original sources, model and algorithm references, and method details.
 
+### AI Assistance
+
 ChatGPT/Codex assisted with project design, debugging, question drafting, figures and interpretation. All reported rankings are measured outputs. The benchmark is AI-assisted.
 
 All reported metrics, predictions and visualizations were obtained
