@@ -1,4 +1,8 @@
 # DocLens
+## [🌐 Try DocLens — Live Demo](https://aisdz.github.io/DocLens/)
+
+Test the search engine directly in your browser.
+No installation or additional setup required.
 
 [Read the executed research notebook](DocLens.ipynb) · [Offline reading copy](results/DocLens.html) · [Review the question set](data/questions.psv) · [Inspect 756 rankings](results/rankings.csv)
 
