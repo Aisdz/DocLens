@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocLens · Textbook search</title>
+<style>/* STYLES */</style>
+</head><body>
+<header>
+  <div class="wrap rail">
+    <a class="brand" href="#search">
+      <svg aria-hidden="true" viewBox="0 0 36 36" width="36" height="36" fill="none">
+        <path d="M4 5h10l5 4v22l-6-4H4z" fill="#ffc459"/>
+        <path d="M21 9l5-4h7v9m-30 17h10l4 3" stroke="#fff" stroke-width="2.3" stroke-linejoin="round"/>
+        <circle cx="26" cy="22" r="6.4" stroke="#fff" stroke-width="2.7"/>
+        <path d="m30.6 26.6 4 4.8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      </svg>DocLens
+    </a>
+    <nav aria-label="Views">
+      <a href="#search" id="modeSearch">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg>Search books
+      </a>
+      <a href="#compare" id="modeCompare">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 20h18M5 16V9h2v7zm6 0V4h2v12zm6 0v-5h2v5z"/></svg>Compare models
+      </a>
+    </nav>
+    <span id="kicker"></span>
+  </div>
+</header>
+<main class="wrap">
+  <div class="sr"><h1 id="title"></h1><p id="lede"></p></div>
+  <section id="live">
+    <div class="query panel">
+      <form id="form">
+        <label class="caption" for="query">Search query</label>
+        <div class="bar">
+          <input id="query" aria-label="Textbook search" type="search" maxlength="350" placeholder="Enter a question or phrase" required autocomplete="off">
+          <button class="primary" type="submit">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg>Search
+          </button>
+        </div>
+      </form>
+      <div class="examples"><span>Examples</span><div id="ideas"></div></div>
+    </div>
+  </section>
+  <section id="comparison" hidden>
+    <div class="query panel">
+      <div class="caption">Test question</div>
+      <div id="case"></div>
+      <div id="models" role="group" aria-label="Model and reference page rank"></div>
+      <p class="help">Select a model to inspect its top three pages. A dash means the reference page fell outside its first 20 results.</p>
+    </div>
+  </section>
+  <div class="sidebar">
+    <div class="search-settings settings panel">
+      <h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 18h8m5 0h5M3 12h12m5 0h1"/><circle cx="8.5" cy="6" r="2.5"/><circle cx="17.5" cy="12" r="2.5"/><circle cx="13.5" cy="18" r="2.5"/></svg>Search settings</h2>
+      <label>Book
+        <select id="book">
+          <option value="all">All three books</option>
+          <option value="deep_learning">Dive into Deep Learning</option>
+          <option value="python">Think Python</option>
+          <option value="psychology">Introduction to Psychology</option>
+        </select>
+      </label>
+      <label>Method
+        <select id="method"><option>BM25</option><option>TF-IDF</option></select>
+      </label>
+    </div>
+    <div class="compare-settings settings panel">
+      <h2><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M3 5l1 1 2-2M3 11l1 1 2-2M3 17l1 1 2-2"/></svg>Question set</h2>
+      <label>Book <select id="subject"></select></label>
+      <label>Topic <select id="topic"></select></label>
+      <label>Wording
+        <select id="style">
+          <option value="direct">Direct</option><option value="paraphrase">Paraphrase</option><option value="scenario">Scenario</option>
+        </select>
+      </label>
+    </div>
+    <aside class="shelf panel" aria-label="Book collection">
+      <h2><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M3 4h4v16H3zm6 0h4v16H9zm6 1 4-1 3 15-4 1zM3 8h4m2 8h4"/></svg>Book collection</h2>
+      <ul>
+        <li>
+          <svg class="cover" viewBox="0 0 50 68" aria-hidden="true">
+            <rect width="50" height="68" fill="#173568"/>
+            <path d="M7 68 34 21l27 47" fill="#265db4"/><path d="m5 43 43 24H5z" fill="#4789e6"/>
+            <g stroke="#9bd5ff" fill="none" stroke-width=".8">
+              <path d="m11 31 15 9-15 9 15 10L11 31l29 19-14-10m14 10-14 9m-15-10 29 1M26 40v19"/>
+            </g>
+            <g fill="#ffdc85"><circle cx="11" cy="31" r="2.1"/><circle cx="11" cy="49" r="2.1"/><circle cx="26" cy="40" r="2.1"/><circle cx="26" cy="59" r="2.1"/><circle cx="40" cy="50" r="2.1"/></g>
+            <text x="9" y="19" font-size="13" font-weight="700" fill="white">D2L</text>
+          </svg>
+          <div>Dive into Deep Learning<small>3,251 pages</small></div>
+        </li>
+        <li>
+          <svg class="cover" viewBox="0 0 50 68" aria-hidden="true">
+            <rect width="50" height="68" fill="#06554f"/>
+            <g fill="none" stroke="#73d5b5" stroke-width="1.6">
+              <circle cx="43" cy="54" r="31"/><circle cx="43" cy="54" r="26"/><circle cx="43" cy="54" r="21"/><circle cx="43" cy="54" r="16"/><circle cx="43" cy="54" r="11"/>
+            </g>
+            <circle cx="43" cy="54" r="7" fill="#f5c769"/>
+            <text x="10" y="24" font-size="23" font-family="Georgia,serif" fill="#fffadb">Ψ</text>
+          </svg>
+          <div>Introduction to Psychology<small>786 pages</small></div>
+        </li>
+        <li>
+          <svg class="cover" viewBox="0 0 50 68" aria-hidden="true">
+            <rect width="50" height="68" fill="#efa641"/>
+            <path d="M5 34h23v12h12v12h10v10H5z" fill="#c15528"/>
+            <path d="M5 46h12v12h11v10H5z" fill="#842d26"/>
+            <path d="M50 22H39v12H28v12H17v12H5" fill="none" stroke="#ffedbc" stroke-width="2"/>
+            <text x="9" y="21" font-size="17" font-weight="800" fill="#43261a">Py</text>
+          </svg>
+          <div>Think Python<small>244 pages</small></div>
+        </li>
+      </ul>
+    </aside>
+  </div>
+  <div class="output">
+    <section class="panel matches" aria-labelledby="heading">
+      <div class="resulthead"><h2 id="heading" aria-live="polite"></h2><span id="status"></span></div>
+      <div id="results"></div>
+    </section>
+    <details class="help"><summary>How search works and where the excerpts come from</summary>
+<p>Live search ranks 16,621 passages from 4,281 PDF pages by term frequency and rarity. Each page appears once. Highlighted words occur in the displayed opening excerpt. Some matches occur later in the passage. Scores order pages within a method and are not confidence percentages. Search runs in this browser.</p>
+<p>Compare models uses saved output from the six Python methods. All three books compete for every test question. The book selector in that view chooses the question set. One reference page per topic was labelled, so other useful pages can count as misses.</p>
+<p>Source text was normalized and shortened for educational use. © respective authors. <a href="https://d2l.ai/">Dive into Deep Learning</a>, Zhang et al., CC BY-SA 4.0 · <a href="https://greenteapress.com/wp/think-python-2e/">Think Python</a>, Downey, CC BY-NC 3.0 · <a href="https://opentextbc.ca/introductiontopsychology/">Introduction to Psychology</a>, Stangor and Walinga, CC BY-NC-SA 4.0 except where noted. Excerpts retain the source licences. PDF page numbers refer to the editions in the project README.</p></details>
+  </div>
+</main>
+<script type="application/json" id="corpus">DATA_JSON</script>
+<script>/* SEARCH */
+ /* APP */</script></body></html>
