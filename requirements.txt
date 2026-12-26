@@ -1,0 +1,16 @@
+# Python 3.12 on macOS (Apple Silicon). Model inference explicitly uses CPU.
+numpy==1.26.4
+scipy==1.15.3
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+pypdfium2==5.13.0
+torch==2.11.0
+transformers==4.57.3
+tokenizers==0.22.1
+huggingface-hub==0.36.0
+safetensors==0.6.2
+requests>=2.32,<3
+pyarrow>=18,<26
+jupyterlab>=4.3,<5
+nbconvert>=7.16,<8

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocLens · Textbook search</title>
+<style>/* STYLES */</style>
+</head><body>
+<header><div class="wrap rail"><a class="brand" href="#search"><svg viewBox="0 0 42 40" width="39" height="37" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M3 6q10-1 16 4v23Q12 28 3 29zM19 10q7-5 16-4v9"/><circle cx="29" cy="24" r="8"/><path d="M35 30l5 6"/></svg>DocLens</a><nav><a href="#search" id="modeSearch">Search books</a><a href="#compare" id="modeCompare">Compare models</a></nav></div></header>
+<main class="wrap">
+<div class="intro"><div class="eyebrow" id="kicker"></div><h1 id="title"></h1><p id="lede"></p></div>
+<section id="live">
+<form id="form"><div class="bar"><svg width="21" height="21" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="7"/><path d="M14 14l6 6"/></svg><input id="query" aria-label="Textbook search" type="search" maxlength="350" placeholder="Enter a question or phrase" required autocomplete="off"><button class="primary" type="submit">Search <span>↗</span></button></div></form>
+<div class="row examples"><small>Try</small><div id="ideas"></div></div>
+<div class="row settings"><label>Book <select id="book"><option value="all">All three books</option><option value="deep_learning">Dive into Deep Learning</option><option value="python">Think Python</option><option value="psychology">Introduction to Psychology</option></select></label>
+<label>Method <select id="method"><option>BM25</option><option>TF-IDF</option></select></label></div>
+</section>
+<section id="comparison" hidden><div class="row settings"><label>Book <select id="subject"></select></label><label>Topic <select id="topic"></select></label><label>Wording <select id="style"><option value="direct">Direct</option><option value="paraphrase">Paraphrase</option><option value="scenario">Scenario</option></select></label></div>
+<div id="case"></div><div id="models"></div><p class="help">Select a model to inspect its top three pages. A dash means the reference page fell outside its first 20 results.</p></section>
+<div class="row resulthead"><h2 id="heading" aria-live="polite"></h2><span id="status"></span></div>
+<section id="results"></section>
+<details class="help"><summary>How search works and where the excerpts come from</summary>
+<p>Live search ranks 16,621 passages from 4,281 PDF pages by term frequency and rarity. Each page appears once. Highlighted words occur in the displayed opening excerpt. Some matches occur later in the passage. Scores order pages within a method and are not confidence percentages. Search runs in this browser.</p>
+<p>Compare models uses saved output from the six Python methods. All three books compete for every test question. The book selector in that view chooses the question set. One reference page per topic was labelled, so other useful pages can count as misses.</p>
+<p>Source text was normalized and shortened for educational use. © respective authors. <a href="https://d2l.ai/">Dive into Deep Learning</a>, Zhang et al., CC BY-SA 4.0 · <a href="https://greenteapress.com/wp/think-python-2e/">Think Python</a>, Downey, CC BY-NC 3.0 · <a href="https://opentextbc.ca/introductiontopsychology/">Introduction to Psychology</a>, Stangor and Walinga, CC BY-NC-SA 4.0 except where noted. Excerpts retain the source licences. PDF page numbers refer to the editions in the project README.</p></details>
+</main>
+<script type="application/json" id="corpus">DATA_JSON</script>
+<script>/* SEARCH */
+ /* APP */</script></body></html>

@@ -1,0 +1,757 @@
+topic,style,question,book,page,method,first_book,first_page,rank,Hit@1,Hit@3,Hit@5,MRR@20,Hit@20
+Meaning errors,direct,How does a semantic error differ from a syntax error?,python,35,TF-IDF,python,35,1,1,1,1,1.0,1
+Meaning errors,direct,How does a semantic error differ from a syntax error?,python,35,BM25,python,35,1,1,1,1,1.0,1
+Meaning errors,direct,How does a semantic error differ from a syntax error?,python,35,MiniLM,python,35,1,1,1,1,1.0,1
+Meaning errors,direct,How does a semantic error differ from a syntax error?,python,35,Hybrid,python,35,1,1,1,1,1.0,1
+Meaning errors,direct,How does a semantic error differ from a syntax error?,python,35,ANN random,python,35,1,1,1,1,1.0,1
+Meaning errors,direct,How does a semantic error differ from a syntax error?,python,35,ANN mixed,python,35,1,1,1,1,1.0,1
+Meaning errors,paraphrase,What kind of bug gives the wrong result even though the program runs?,python,35,TF-IDF,python,222,0,0,0,0,0.0,0
+Meaning errors,paraphrase,What kind of bug gives the wrong result even though the program runs?,python,35,BM25,python,156,0,0,0,0,0.0,0
+Meaning errors,paraphrase,What kind of bug gives the wrong result even though the program runs?,python,35,MiniLM,python,222,4,0,0,1,0.25,1
+Meaning errors,paraphrase,What kind of bug gives the wrong result even though the program runs?,python,35,Hybrid,python,222,12,0,0,0,0.08333333333333333,1
+Meaning errors,paraphrase,What kind of bug gives the wrong result even though the program runs?,python,35,ANN random,python,220,17,0,0,0,0.058823529411764705,1
+Meaning errors,paraphrase,What kind of bug gives the wrong result even though the program runs?,python,35,ANN mixed,python,220,6,0,0,0,0.16666666666666666,1
+Meaning errors,scenario,My script runs without exceptions but prints a totally wrong total. What kind of mistake is this?,python,35,TF-IDF,deep_learning,1235,0,0,0,0,0.0,0
+Meaning errors,scenario,My script runs without exceptions but prints a totally wrong total. What kind of mistake is this?,python,35,BM25,python,226,0,0,0,0,0.0,0
+Meaning errors,scenario,My script runs without exceptions but prints a totally wrong total. What kind of mistake is this?,python,35,MiniLM,python,33,6,0,0,0,0.16666666666666666,1
+Meaning errors,scenario,My script runs without exceptions but prints a totally wrong total. What kind of mistake is this?,python,35,Hybrid,python,33,19,0,0,0,0.05263157894736842,1
+Meaning errors,scenario,My script runs without exceptions but prints a totally wrong total. What kind of mistake is this?,python,35,ANN random,deep_learning,1116,13,0,0,0,0.07692307692307693,1
+Meaning errors,scenario,My script runs without exceptions but prints a totally wrong total. What kind of mistake is this?,python,35,ANN mixed,python,220,10,0,0,0,0.1,1
+Remainder,direct,What does the modulus operator return for two integers?,python,61,TF-IDF,python,69,3,0,1,1,0.3333333333333333,1
+Remainder,direct,What does the modulus operator return for two integers?,python,61,BM25,python,160,3,0,1,1,0.3333333333333333,1
+Remainder,direct,What does the modulus operator return for two integers?,python,61,MiniLM,python,69,2,0,1,1,0.5,1
+Remainder,direct,What does the modulus operator return for two integers?,python,61,Hybrid,python,69,2,0,1,1,0.5,1
+Remainder,direct,What does the modulus operator return for two integers?,python,61,ANN random,python,69,3,0,1,1,0.3333333333333333,1
+Remainder,direct,What does the modulus operator return for two integers?,python,61,ANN mixed,python,69,3,0,1,1,0.3333333333333333,1
+Remainder,paraphrase,Which operation tells me what is left over after division?,python,61,TF-IDF,python,68,6,0,0,0,0.16666666666666666,1
+Remainder,paraphrase,Which operation tells me what is left over after division?,python,61,BM25,deep_learning,132,3,0,1,1,0.3333333333333333,1
+Remainder,paraphrase,Which operation tells me what is left over after division?,python,61,MiniLM,python,69,3,0,1,1,0.3333333333333333,1
+Remainder,paraphrase,Which operation tells me what is left over after division?,python,61,Hybrid,python,61,1,1,1,1,1.0,1
+Remainder,paraphrase,Which operation tells me what is left over after division?,python,61,ANN random,python,34,3,0,1,1,0.3333333333333333,1
+Remainder,paraphrase,Which operation tells me what is left over after division?,python,61,ANN mixed,python,139,9,0,0,0,0.1111111111111111,1
+Remainder,scenario,I need to turn 105 minutes into hours and leftover minutes. How do I get the 45?,python,61,TF-IDF,python,61,1,1,1,1,1.0,1
+Remainder,scenario,I need to turn 105 minutes into hours and leftover minutes. How do I get the 45?,python,61,BM25,python,61,1,1,1,1,1.0,1
+Remainder,scenario,I need to turn 105 minutes into hours and leftover minutes. How do I get the 45?,python,61,MiniLM,python,61,1,1,1,1,1.0,1
+Remainder,scenario,I need to turn 105 minutes into hours and leftover minutes. How do I get the 45?,python,61,Hybrid,python,61,1,1,1,1,1.0,1
+Remainder,scenario,I need to turn 105 minutes into hours and leftover minutes. How do I get the 45?,python,61,ANN random,python,61,1,1,1,1,1.0,1
+Remainder,scenario,I need to turn 105 minutes into hours and leftover minutes. How do I get the 45?,python,61,ANN mixed,python,61,1,1,1,1,1.0,1
+Recursive calls,direct,What happens at the base case in the countdown stack diagram?,python,66,TF-IDF,python,66,1,1,1,1,1.0,1
+Recursive calls,direct,What happens at the base case in the countdown stack diagram?,python,66,BM25,python,66,1,1,1,1,1.0,1
+Recursive calls,direct,What happens at the base case in the countdown stack diagram?,python,66,MiniLM,python,66,1,1,1,1,1.0,1
+Recursive calls,direct,What happens at the base case in the countdown stack diagram?,python,66,Hybrid,python,66,1,1,1,1,1.0,1
+Recursive calls,direct,What happens at the base case in the countdown stack diagram?,python,66,ANN random,python,66,1,1,1,1,1.0,1
+Recursive calls,direct,What happens at the base case in the countdown stack diagram?,python,66,ANN mixed,python,66,1,1,1,1,1.0,1
+Recursive calls,paraphrase,When does a function that calls itself stop adding new frames?,python,66,TF-IDF,python,131,2,0,1,1,0.5,1
+Recursive calls,paraphrase,When does a function that calls itself stop adding new frames?,python,66,BM25,python,66,1,1,1,1,1.0,1
+Recursive calls,paraphrase,When does a function that calls itself stop adding new frames?,python,66,MiniLM,python,45,4,0,0,1,0.25,1
+Recursive calls,paraphrase,When does a function that calls itself stop adding new frames?,python,66,Hybrid,python,66,1,1,1,1,1.0,1
+Recursive calls,paraphrase,When does a function that calls itself stop adding new frames?,python,66,ANN random,python,66,1,1,1,1,1.0,1
+Recursive calls,paraphrase,When does a function that calls itself stop adding new frames?,python,66,ANN mixed,python,66,1,1,1,1,1.0,1
+Recursive calls,scenario,I traced countdown from three to zero. Why is there no fourth call after zero?,python,66,TF-IDF,python,65,2,0,1,1,0.5,1
+Recursive calls,scenario,I traced countdown from three to zero. Why is there no fourth call after zero?,python,66,BM25,python,65,2,0,1,1,0.5,1
+Recursive calls,scenario,I traced countdown from three to zero. Why is there no fourth call after zero?,python,66,MiniLM,python,65,2,0,1,1,0.5,1
+Recursive calls,scenario,I traced countdown from three to zero. Why is there no fourth call after zero?,python,66,Hybrid,python,65,2,0,1,1,0.5,1
+Recursive calls,scenario,I traced countdown from three to zero. Why is there no fourth call after zero?,python,66,ANN random,python,65,3,0,1,1,0.3333333333333333,1
+Recursive calls,scenario,I traced countdown from three to zero. Why is there no fourth call after zero?,python,66,ANN mixed,python,66,1,1,1,1,1.0,1
+Strings,direct,What does it mean that Python strings are immutable?,python,96,TF-IDF,python,149,6,0,0,0,0.16666666666666666,1
+Strings,direct,What does it mean that Python strings are immutable?,python,96,BM25,python,149,4,0,0,1,0.25,1
+Strings,direct,What does it mean that Python strings are immutable?,python,96,MiniLM,python,101,3,0,1,1,0.3333333333333333,1
+Strings,direct,What does it mean that Python strings are immutable?,python,96,Hybrid,python,96,1,1,1,1,1.0,1
+Strings,direct,What does it mean that Python strings are immutable?,python,96,ANN random,python,96,1,1,1,1,1.0,1
+Strings,direct,What does it mean that Python strings are immutable?,python,96,ANN mixed,python,96,1,1,1,1,1.0,1
+Strings,paraphrase,Why does changing one letter by its index fail?,python,96,TF-IDF,python,96,1,1,1,1,1.0,1
+Strings,paraphrase,Why does changing one letter by its index fail?,python,96,BM25,python,96,1,1,1,1,1.0,1
+Strings,paraphrase,Why does changing one letter by its index fail?,python,96,MiniLM,python,96,1,1,1,1,1.0,1
+Strings,paraphrase,Why does changing one letter by its index fail?,python,96,Hybrid,python,96,1,1,1,1,1.0,1
+Strings,paraphrase,Why does changing one letter by its index fail?,python,96,ANN random,python,96,1,1,1,1,1.0,1
+Strings,paraphrase,Why does changing one letter by its index fail?,python,96,ANN mixed,python,96,1,1,1,1,1.0,1
+Strings,scenario,I tried to replace the H in Hello by assigning to greeting[0]. Why did I get a TypeError?,python,96,TF-IDF,python,96,1,1,1,1,1.0,1
+Strings,scenario,I tried to replace the H in Hello by assigning to greeting[0]. Why did I get a TypeError?,python,96,BM25,python,96,1,1,1,1,1.0,1
+Strings,scenario,I tried to replace the H in Hello by assigning to greeting[0]. Why did I get a TypeError?,python,96,MiniLM,python,96,1,1,1,1,1.0,1
+Strings,scenario,I tried to replace the H in Hello by assigning to greeting[0]. Why did I get a TypeError?,python,96,Hybrid,python,96,1,1,1,1,1.0,1
+Strings,scenario,I tried to replace the H in Hello by assigning to greeting[0]. Why did I get a TypeError?,python,96,ANN random,python,96,1,1,1,1,1.0,1
+Strings,scenario,I tried to replace the H in Hello by assigning to greeting[0]. Why did I get a TypeError?,python,96,ANN mixed,python,96,1,1,1,1,1.0,1
+Summation,direct,Which built-in function replaces an accumulator for adding list elements?,python,115,TF-IDF,python,115,1,1,1,1,1.0,1
+Summation,direct,Which built-in function replaces an accumulator for adding list elements?,python,115,BM25,python,115,1,1,1,1,1.0,1
+Summation,direct,Which built-in function replaces an accumulator for adding list elements?,python,115,MiniLM,python,122,2,0,1,1,0.5,1
+Summation,direct,Which built-in function replaces an accumulator for adding list elements?,python,115,Hybrid,python,115,1,1,1,1,1.0,1
+Summation,direct,Which built-in function replaces an accumulator for adding list elements?,python,115,ANN random,python,115,1,1,1,1,1.0,1
+Summation,direct,Which built-in function replaces an accumulator for adding list elements?,python,115,ANN mixed,python,115,1,1,1,1,1.0,1
+Summation,paraphrase,Is there a shortcut for adding every number in a sequence without writing a loop?,python,115,TF-IDF,python,226,6,0,0,0,0.16666666666666666,1
+Summation,paraphrase,Is there a shortcut for adding every number in a sequence without writing a loop?,python,115,BM25,python,226,8,0,0,0,0.125,1
+Summation,paraphrase,Is there a shortcut for adding every number in a sequence without writing a loop?,python,115,MiniLM,python,115,1,1,1,1,1.0,1
+Summation,paraphrase,Is there a shortcut for adding every number in a sequence without writing a loop?,python,115,Hybrid,python,115,1,1,1,1,1.0,1
+Summation,paraphrase,Is there a shortcut for adding every number in a sequence without writing a loop?,python,115,ANN random,python,226,2,0,1,1,0.5,1
+Summation,paraphrase,Is there a shortcut for adding every number in a sequence without writing a loop?,python,115,ANN mixed,python,86,4,0,0,1,0.25,1
+Summation,scenario,I keep a running total while reading a list of prices. How could I do the addition in one call?,python,115,TF-IDF,python,226,2,0,1,1,0.5,1
+Summation,scenario,I keep a running total while reading a list of prices. How could I do the addition in one call?,python,115,BM25,python,226,2,0,1,1,0.5,1
+Summation,scenario,I keep a running total while reading a list of prices. How could I do the addition in one call?,python,115,MiniLM,python,115,1,1,1,1,1.0,1
+Summation,scenario,I keep a running total while reading a list of prices. How could I do the addition in one call?,python,115,Hybrid,python,115,1,1,1,1,1.0,1
+Summation,scenario,I keep a running total while reading a list of prices. How could I do the addition in one call?,python,115,ANN random,python,226,2,0,1,1,0.5,1
+Summation,scenario,I keep a running total while reading a list of prices. How could I do the addition in one call?,python,115,ANN mixed,deep_learning,323,5,0,0,1,0.2,1
+Aliasing,direct,How does list aliasing work after assignment?,python,118,TF-IDF,python,119,3,0,1,1,0.3333333333333333,1
+Aliasing,direct,How does list aliasing work after assignment?,python,118,BM25,python,119,5,0,0,1,0.2,1
+Aliasing,direct,How does list aliasing work after assignment?,python,118,MiniLM,python,118,1,1,1,1,1.0,1
+Aliasing,direct,How does list aliasing work after assignment?,python,118,Hybrid,python,119,2,0,1,1,0.5,1
+Aliasing,direct,How does list aliasing work after assignment?,python,118,ANN random,python,119,2,0,1,1,0.5,1
+Aliasing,direct,How does list aliasing work after assignment?,python,118,ANN mixed,python,118,1,1,1,1,1.0,1
+Aliasing,paraphrase,Why might two variable names point to a single mutable value?,python,118,TF-IDF,python,31,4,0,0,1,0.25,1
+Aliasing,paraphrase,Why might two variable names point to a single mutable value?,python,118,BM25,python,36,6,0,0,0,0.16666666666666666,1
+Aliasing,paraphrase,Why might two variable names point to a single mutable value?,python,118,MiniLM,python,44,2,0,1,1,0.5,1
+Aliasing,paraphrase,Why might two variable names point to a single mutable value?,python,118,Hybrid,python,118,1,1,1,1,1.0,1
+Aliasing,paraphrase,Why might two variable names point to a single mutable value?,python,118,ANN random,python,36,4,0,0,1,0.25,1
+Aliasing,paraphrase,Why might two variable names point to a single mutable value?,python,118,ANN mixed,python,133,4,0,0,1,0.25,1
+Aliasing,scenario,I set b equal to a and now edits through b also affect a. Did Python copy my list?,python,118,TF-IDF,psychology,785,0,0,0,0,0.0,0
+Aliasing,scenario,I set b equal to a and now edits through b also affect a. Did Python copy my list?,python,118,BM25,python,114,0,0,0,0,0.0,0
+Aliasing,scenario,I set b equal to a and now edits through b also affect a. Did Python copy my list?,python,118,MiniLM,python,118,1,1,1,1,1.0,1
+Aliasing,scenario,I set b equal to a and now edits through b also affect a. Did Python copy my list?,python,118,Hybrid,python,85,8,0,0,0,0.125,1
+Aliasing,scenario,I set b equal to a and now edits through b also affect a. Did Python copy my list?,python,118,ANN random,python,114,17,0,0,0,0.058823529411764705,1
+Aliasing,scenario,I set b equal to a and now edits through b also affect a. Did Python copy my list?,python,118,ANN mixed,python,118,1,1,1,1,1.0,1
+Bisection,direct,Where does a bisection search start in a sorted word list?,python,123,TF-IDF,python,123,1,1,1,1,1.0,1
+Bisection,direct,Where does a bisection search start in a sorted word list?,python,123,BM25,python,123,1,1,1,1,1.0,1
+Bisection,direct,Where does a bisection search start in a sorted word list?,python,123,MiniLM,python,123,1,1,1,1,1.0,1
+Bisection,direct,Where does a bisection search start in a sorted word list?,python,123,Hybrid,python,123,1,1,1,1,1.0,1
+Bisection,direct,Where does a bisection search start in a sorted word list?,python,123,ANN random,python,123,1,1,1,1,1.0,1
+Bisection,direct,Where does a bisection search start in a sorted word list?,python,123,ANN mixed,python,123,1,1,1,1,1.0,1
+Bisection,paraphrase,How do I use alphabetical order to cut the search space in half?,python,123,TF-IDF,python,123,1,1,1,1,1.0,1
+Bisection,paraphrase,How do I use alphabetical order to cut the search space in half?,python,123,BM25,python,123,1,1,1,1,1.0,1
+Bisection,paraphrase,How do I use alphabetical order to cut the search space in half?,python,123,MiniLM,python,123,1,1,1,1,1.0,1
+Bisection,paraphrase,How do I use alphabetical order to cut the search space in half?,python,123,Hybrid,python,123,1,1,1,1,1.0,1
+Bisection,paraphrase,How do I use alphabetical order to cut the search space in half?,python,123,ANN random,python,123,1,1,1,1,1.0,1
+Bisection,paraphrase,How do I use alphabetical order to cut the search space in half?,python,123,ANN mixed,python,123,1,1,1,1,1.0,1
+Bisection,scenario,A dictionary has thousands of words. How can I look up a term without checking every entry?,python,123,TF-IDF,python,227,2,0,1,1,0.5,1
+Bisection,scenario,A dictionary has thousands of words. How can I look up a term without checking every entry?,python,123,BM25,python,227,2,0,1,1,0.5,1
+Bisection,scenario,A dictionary has thousands of words. How can I look up a term without checking every entry?,python,123,MiniLM,python,135,2,0,1,1,0.5,1
+Bisection,scenario,A dictionary has thousands of words. How can I look up a term without checking every entry?,python,123,Hybrid,python,123,1,1,1,1,1.0,1
+Bisection,scenario,A dictionary has thousands of words. How can I look up a term without checking every entry?,python,123,ANN random,python,227,2,0,1,1,0.5,1
+Bisection,scenario,A dictionary has thousands of words. How can I look up a term without checking every entry?,python,123,ANN mixed,python,227,2,0,1,1,0.5,1
+Mapping,direct,What does a Python dictionary map keys to?,python,125,TF-IDF,python,228,2,0,1,1,0.5,1
+Mapping,direct,What does a Python dictionary map keys to?,python,125,BM25,python,228,2,0,1,1,0.5,1
+Mapping,direct,What does a Python dictionary map keys to?,python,125,MiniLM,python,125,1,1,1,1,1.0,1
+Mapping,direct,What does a Python dictionary map keys to?,python,125,Hybrid,python,125,1,1,1,1,1.0,1
+Mapping,direct,What does a Python dictionary map keys to?,python,125,ANN random,python,228,2,0,1,1,0.5,1
+Mapping,direct,What does a Python dictionary map keys to?,python,125,ANN mixed,python,228,2,0,1,1,0.5,1
+Mapping,paraphrase,How can I associate each word with a corresponding translation?,python,125,TF-IDF,deep_learning,422,0,0,0,0,0.0,0
+Mapping,paraphrase,How can I associate each word with a corresponding translation?,python,125,BM25,python,152,0,0,0,0,0.0,0
+Mapping,paraphrase,How can I associate each word with a corresponding translation?,python,125,MiniLM,python,145,0,0,0,0,0.0,0
+Mapping,paraphrase,How can I associate each word with a corresponding translation?,python,125,Hybrid,deep_learning,1748,0,0,0,0,0.0,0
+Mapping,paraphrase,How can I associate each word with a corresponding translation?,python,125,ANN random,python,152,0,0,0,0,0.0,0
+Mapping,paraphrase,How can I associate each word with a corresponding translation?,python,125,ANN mixed,python,145,0,0,0,0,0.0,0
+Mapping,scenario,I need to look up Spanish equivalents of English words using a word as an index. Which structure fits?,python,125,TF-IDF,python,96,14,0,0,0,0.07142857142857142,1
+Mapping,scenario,I need to look up Spanish equivalents of English words using a word as an index. Which structure fits?,python,125,BM25,deep_learning,1775,8,0,0,0,0.125,1
+Mapping,scenario,I need to look up Spanish equivalents of English words using a word as an index. Which structure fits?,python,125,MiniLM,python,105,0,0,0,0,0.0,0
+Mapping,scenario,I need to look up Spanish equivalents of English words using a word as an index. Which structure fits?,python,125,Hybrid,python,105,0,0,0,0,0.0,0
+Mapping,scenario,I need to look up Spanish equivalents of English words using a word as an index. Which structure fits?,python,125,ANN random,python,105,0,0,0,0,0.0,0
+Mapping,scenario,I need to look up Spanish equivalents of English words using a word as an index. Which structure fits?,python,125,ANN mixed,python,238,0,0,0,0,0.0,0
+Saving results,direct,How does the memoized Fibonacci function use its dictionary?,python,131,TF-IDF,python,131,1,1,1,1,1.0,1
+Saving results,direct,How does the memoized Fibonacci function use its dictionary?,python,131,BM25,python,131,1,1,1,1,1.0,1
+Saving results,direct,How does the memoized Fibonacci function use its dictionary?,python,131,MiniLM,python,131,1,1,1,1,1.0,1
+Saving results,direct,How does the memoized Fibonacci function use its dictionary?,python,131,Hybrid,python,131,1,1,1,1,1.0,1
+Saving results,direct,How does the memoized Fibonacci function use its dictionary?,python,131,ANN random,python,131,1,1,1,1,1.0,1
+Saving results,direct,How does the memoized Fibonacci function use its dictionary?,python,131,ANN mixed,python,131,1,1,1,1,1.0,1
+Saving results,paraphrase,Where can a recursive calculation store previous answers for reuse?,python,131,TF-IDF,python,205,0,0,0,0,0.0,0
+Saving results,paraphrase,Where can a recursive calculation store previous answers for reuse?,python,131,BM25,python,148,0,0,0,0,0.0,0
+Saving results,paraphrase,Where can a recursive calculation store previous answers for reuse?,python,131,MiniLM,python,85,15,0,0,0,0.06666666666666667,1
+Saving results,paraphrase,Where can a recursive calculation store previous answers for reuse?,python,131,Hybrid,python,79,0,0,0,0,0.0,0
+Saving results,paraphrase,Where can a recursive calculation store previous answers for reuse?,python,131,ANN random,python,79,0,0,0,0,0.0,0
+Saving results,paraphrase,Where can a recursive calculation store previous answers for reuse?,python,131,ANN mixed,python,85,0,0,0,0,0.0,0
+Saving results,scenario,My Fibonacci program recomputes smaller numbers many times. How can a lookup table save work?,python,131,TF-IDF,python,131,1,1,1,1,1.0,1
+Saving results,scenario,My Fibonacci program recomputes smaller numbers many times. How can a lookup table save work?,python,131,BM25,python,131,1,1,1,1,1.0,1
+Saving results,scenario,My Fibonacci program recomputes smaller numbers many times. How can a lookup table save work?,python,131,MiniLM,python,131,1,1,1,1,1.0,1
+Saving results,scenario,My Fibonacci program recomputes smaller numbers many times. How can a lookup table save work?,python,131,Hybrid,python,131,1,1,1,1,1.0,1
+Saving results,scenario,My Fibonacci program recomputes smaller numbers many times. How can a lookup table save work?,python,131,ANN random,python,131,1,1,1,1,1.0,1
+Saving results,scenario,My Fibonacci program recomputes smaller numbers many times. How can a lookup table save work?,python,131,ANN mixed,deep_learning,2367,9,0,0,0,0.1111111111111111,1
+Tuple syntax,direct,How does Python represent a tuple syntactically?,python,137,TF-IDF,python,137,1,1,1,1,1.0,1
+Tuple syntax,direct,How does Python represent a tuple syntactically?,python,137,BM25,python,137,1,1,1,1,1.0,1
+Tuple syntax,direct,How does Python represent a tuple syntactically?,python,137,MiniLM,python,137,1,1,1,1,1.0,1
+Tuple syntax,direct,How does Python represent a tuple syntactically?,python,137,Hybrid,python,137,1,1,1,1,1.0,1
+Tuple syntax,direct,How does Python represent a tuple syntactically?,python,137,ANN random,python,137,1,1,1,1,1.0,1
+Tuple syntax,direct,How does Python represent a tuple syntactically?,python,137,ANN mixed,python,137,1,1,1,1,1.0,1
+Tuple syntax,paraphrase,What punctuation separates the elements of an immutable sequence of values?,python,137,TF-IDF,python,143,4,0,0,1,0.25,1
+Tuple syntax,paraphrase,What punctuation separates the elements of an immutable sequence of values?,python,137,BM25,python,138,3,0,1,1,0.3333333333333333,1
+Tuple syntax,paraphrase,What punctuation separates the elements of an immutable sequence of values?,python,137,MiniLM,python,101,14,0,0,0,0.07142857142857142,1
+Tuple syntax,paraphrase,What punctuation separates the elements of an immutable sequence of values?,python,137,Hybrid,python,101,5,0,0,1,0.2,1
+Tuple syntax,paraphrase,What punctuation separates the elements of an immutable sequence of values?,python,137,ANN random,python,101,4,0,0,1,0.25,1
+Tuple syntax,paraphrase,What punctuation separates the elements of an immutable sequence of values?,python,137,ANN mixed,python,101,3,0,1,1,0.3333333333333333,1
+Tuple syntax,scenario,I want a fixed sequence of several different types. How do I write it as a literal?,python,137,TF-IDF,python,27,0,0,0,0,0.0,0
+Tuple syntax,scenario,I want a fixed sequence of several different types. How do I write it as a literal?,python,137,BM25,deep_learning,579,0,0,0,0,0.0,0
+Tuple syntax,scenario,I want a fixed sequence of several different types. How do I write it as a literal?,python,137,MiniLM,python,101,0,0,0,0,0.0,0
+Tuple syntax,scenario,I want a fixed sequence of several different types. How do I write it as a literal?,python,137,Hybrid,deep_learning,1786,0,0,0,0,0.0,0
+Tuple syntax,scenario,I want a fixed sequence of several different types. How do I write it as a literal?,python,137,ANN random,python,189,0,0,0,0,0.0,0
+Tuple syntax,scenario,I want a fixed sequence of several different types. How do I write it as a literal?,python,137,ANN mixed,python,237,0,0,0,0,0.0,0
+Variable arity,direct,How does the star in a gather parameter work?,python,140,TF-IDF,deep_learning,1108,2,0,1,1,0.5,1
+Variable arity,direct,How does the star in a gather parameter work?,python,140,BM25,deep_learning,1108,2,0,1,1,0.5,1
+Variable arity,direct,How does the star in a gather parameter work?,python,140,MiniLM,deep_learning,1108,2,0,1,1,0.5,1
+Variable arity,direct,How does the star in a gather parameter work?,python,140,Hybrid,deep_learning,1108,2,0,1,1,0.5,1
+Variable arity,direct,How does the star in a gather parameter work?,python,140,ANN random,deep_learning,1108,2,0,1,1,0.5,1
+Variable arity,direct,How does the star in a gather parameter work?,python,140,ANN mixed,deep_learning,1108,2,0,1,1,0.5,1
+Variable arity,paraphrase,What collects an arbitrary number of arguments into a tuple?,python,140,TF-IDF,python,212,2,0,1,1,0.5,1
+Variable arity,paraphrase,What collects an arbitrary number of arguments into a tuple?,python,140,BM25,python,140,1,1,1,1,1.0,1
+Variable arity,paraphrase,What collects an arbitrary number of arguments into a tuple?,python,140,MiniLM,python,140,1,1,1,1,1.0,1
+Variable arity,paraphrase,What collects an arbitrary number of arguments into a tuple?,python,140,Hybrid,python,140,1,1,1,1,1.0,1
+Variable arity,paraphrase,What collects an arbitrary number of arguments into a tuple?,python,140,ANN random,python,140,1,1,1,1,1.0,1
+Variable arity,paraphrase,What collects an arbitrary number of arguments into a tuple?,python,140,ANN mixed,python,140,1,1,1,1,1.0,1
+Variable arity,scenario,I want my printall function to accept one input or twenty. What parameter syntax should I use?,python,140,TF-IDF,python,213,2,0,1,1,0.5,1
+Variable arity,scenario,I want my printall function to accept one input or twenty. What parameter syntax should I use?,python,140,BM25,python,213,2,0,1,1,0.5,1
+Variable arity,scenario,I want my printall function to accept one input or twenty. What parameter syntax should I use?,python,140,MiniLM,python,151,2,0,1,1,0.5,1
+Variable arity,scenario,I want my printall function to accept one input or twenty. What parameter syntax should I use?,python,140,Hybrid,python,140,1,1,1,1,1.0,1
+Variable arity,scenario,I want my printall function to accept one input or twenty. What parameter syntax should I use?,python,140,ANN random,python,140,1,1,1,1,1.0,1
+Variable arity,scenario,I want my printall function to accept one input or twenty. What parameter syntax should I use?,python,140,ANN mixed,python,140,1,1,1,1,1.0,1
+Nested copies,direct,What does deepcopy do to a rectangle and its corner?,python,174,TF-IDF,python,172,3,0,1,1,0.3333333333333333,1
+Nested copies,direct,What does deepcopy do to a rectangle and its corner?,python,174,BM25,python,174,1,1,1,1,1.0,1
+Nested copies,direct,What does deepcopy do to a rectangle and its corner?,python,174,MiniLM,python,174,1,1,1,1,1.0,1
+Nested copies,direct,What does deepcopy do to a rectangle and its corner?,python,174,Hybrid,python,174,1,1,1,1,1.0,1
+Nested copies,direct,What does deepcopy do to a rectangle and its corner?,python,174,ANN random,python,174,1,1,1,1,1.0,1
+Nested copies,direct,What does deepcopy do to a rectangle and its corner?,python,174,ANN mixed,python,174,1,1,1,1,1.0,1
+Nested copies,paraphrase,How do I duplicate an object so even its nested parts are independent?,python,174,TF-IDF,deep_learning,2809,3,0,1,1,0.3333333333333333,1
+Nested copies,paraphrase,How do I duplicate an object so even its nested parts are independent?,python,174,BM25,python,173,2,0,1,1,0.5,1
+Nested copies,paraphrase,How do I duplicate an object so even its nested parts are independent?,python,174,MiniLM,python,174,1,1,1,1,1.0,1
+Nested copies,paraphrase,How do I duplicate an object so even its nested parts are independent?,python,174,Hybrid,python,174,1,1,1,1,1.0,1
+Nested copies,paraphrase,How do I duplicate an object so even its nested parts are independent?,python,174,ANN random,python,173,2,0,1,1,0.5,1
+Nested copies,paraphrase,How do I duplicate an object so even its nested parts are independent?,python,174,ANN mixed,python,174,1,1,1,1,1.0,1
+Nested copies,scenario,I need a second box whose corner can move without affecting the original. Which copy operation should I use?,python,174,TF-IDF,python,174,1,1,1,1,1.0,1
+Nested copies,scenario,I need a second box whose corner can move without affecting the original. Which copy operation should I use?,python,174,BM25,python,174,1,1,1,1,1.0,1
+Nested copies,scenario,I need a second box whose corner can move without affecting the original. Which copy operation should I use?,python,174,MiniLM,python,174,1,1,1,1,1.0,1
+Nested copies,scenario,I need a second box whose corner can move without affecting the original. Which copy operation should I use?,python,174,Hybrid,python,174,1,1,1,1,1.0,1
+Nested copies,scenario,I need a second box whose corner can move without affecting the original. Which copy operation should I use?,python,174,ANN random,python,174,1,1,1,1,1.0,1
+Nested copies,scenario,I need a second box whose corner can move without affecting the original. Which copy operation should I use?,python,174,ANN mixed,python,174,1,1,1,1,1.0,1
+Custom addition,direct,How does operator overloading connect Python operators to special methods?,python,188,TF-IDF,python,187,4,0,0,1,0.25,1
+Custom addition,direct,How does operator overloading connect Python operators to special methods?,python,188,BM25,python,187,3,0,1,1,0.3333333333333333,1
+Custom addition,direct,How does operator overloading connect Python operators to special methods?,python,188,MiniLM,python,187,3,0,1,1,0.3333333333333333,1
+Custom addition,direct,How does operator overloading connect Python operators to special methods?,python,188,Hybrid,python,187,3,0,1,1,0.3333333333333333,1
+Custom addition,direct,How does operator overloading connect Python operators to special methods?,python,188,ANN random,python,187,2,0,1,1,0.5,1
+Custom addition,direct,How does operator overloading connect Python operators to special methods?,python,188,ANN mixed,python,187,2,0,1,1,0.5,1
+Custom addition,paraphrase,How can a class define what the plus symbol means for its instances?,python,188,TF-IDF,python,202,0,0,0,0,0.0,0
+Custom addition,paraphrase,How can a class define what the plus symbol means for its instances?,python,188,BM25,python,202,0,0,0,0,0.0,0
+Custom addition,paraphrase,How can a class define what the plus symbol means for its instances?,python,188,MiniLM,python,188,1,1,1,1,1.0,1
+Custom addition,paraphrase,How can a class define what the plus symbol means for its instances?,python,188,Hybrid,python,202,9,0,0,0,0.1111111111111111,1
+Custom addition,paraphrase,How can a class define what the plus symbol means for its instances?,python,188,ANN random,python,202,15,0,0,0,0.06666666666666667,1
+Custom addition,paraphrase,How can a class define what the plus symbol means for its instances?,python,188,ANN mixed,python,188,1,1,1,1,1.0,1
+Custom addition,scenario,I created a Point type and want p1 + p2 to work. Which method should I implement?,python,188,TF-IDF,python,173,0,0,0,0,0.0,0
+Custom addition,scenario,I created a Point type and want p1 + p2 to work. Which method should I implement?,python,188,BM25,python,173,13,0,0,0,0.07692307692307693,1
+Custom addition,scenario,I created a Point type and want p1 + p2 to work. Which method should I implement?,python,188,MiniLM,python,212,9,0,0,0,0.1111111111111111,1
+Custom addition,scenario,I created a Point type and want p1 + p2 to work. Which method should I implement?,python,188,Hybrid,python,173,4,0,0,1,0.25,1
+Custom addition,scenario,I created a Point type and want p1 + p2 to work. Which method should I implement?,python,188,ANN random,python,173,8,0,0,0,0.125,1
+Custom addition,scenario,I created a Point type and want p1 + p2 to work. Which method should I implement?,python,188,ANN mixed,python,171,3,0,1,1,0.3333333333333333,1
+Generic functions,direct,How does polymorphism allow sum to work on different types?,python,190,TF-IDF,python,189,2,0,1,1,0.5,1
+Generic functions,direct,How does polymorphism allow sum to work on different types?,python,190,BM25,python,189,2,0,1,1,0.5,1
+Generic functions,direct,How does polymorphism allow sum to work on different types?,python,190,MiniLM,python,190,1,1,1,1,1.0,1
+Generic functions,direct,How does polymorphism allow sum to work on different types?,python,190,Hybrid,python,191,2,0,1,1,0.5,1
+Generic functions,direct,How does polymorphism allow sum to work on different types?,python,190,ANN random,python,190,1,1,1,1,1.0,1
+Generic functions,direct,How does polymorphism allow sum to work on different types?,python,190,ANN mixed,python,190,1,1,1,1,1.0,1
+Generic functions,paraphrase,Why can one function operate on objects from several classes?,python,190,TF-IDF,psychology,298,18,0,0,0,0.05555555555555555,1
+Generic functions,paraphrase,Why can one function operate on objects from several classes?,python,190,BM25,psychology,298,14,0,0,0,0.07142857142857142,1
+Generic functions,paraphrase,Why can one function operate on objects from several classes?,python,190,MiniLM,python,184,11,0,0,0,0.09090909090909091,1
+Generic functions,paraphrase,Why can one function operate on objects from several classes?,python,190,Hybrid,python,201,4,0,0,1,0.25,1
+Generic functions,paraphrase,Why can one function operate on objects from several classes?,python,190,ANN random,python,183,7,0,0,0,0.14285714285714285,1
+Generic functions,paraphrase,Why can one function operate on objects from several classes?,python,190,ANN mixed,python,183,12,0,0,0,0.08333333333333333,1
+Generic functions,scenario,I wrote an addition method for Time objects. Why can the built-in sum now work with them?,python,190,TF-IDF,python,190,1,1,1,1,1.0,1
+Generic functions,scenario,I wrote an addition method for Time objects. Why can the built-in sum now work with them?,python,190,BM25,python,190,1,1,1,1,1.0,1
+Generic functions,scenario,I wrote an addition method for Time objects. Why can the built-in sum now work with them?,python,190,MiniLM,python,189,3,0,1,1,0.3333333333333333,1
+Generic functions,scenario,I wrote an addition method for Time objects. Why can the built-in sum now work with them?,python,190,Hybrid,python,190,1,1,1,1,1.0,1
+Generic functions,scenario,I wrote an addition method for Time objects. Why can the built-in sum now work with them?,python,190,ANN random,python,190,1,1,1,1,1.0,1
+Generic functions,scenario,I wrote an addition method for Time objects. Why can the built-in sum now work with them?,python,190,ANN mixed,python,190,1,1,1,1,1.0,1
+Causality,direct,What limitation does correlational research have for demonstrating causation?,psychology,127,TF-IDF,psychology,127,1,1,1,1,1.0,1
+Causality,direct,What limitation does correlational research have for demonstrating causation?,psychology,127,BM25,psychology,127,1,1,1,1,1.0,1
+Causality,direct,What limitation does correlational research have for demonstrating causation?,psychology,127,MiniLM,psychology,127,1,1,1,1,1.0,1
+Causality,direct,What limitation does correlational research have for demonstrating causation?,psychology,127,Hybrid,psychology,127,1,1,1,1,1.0,1
+Causality,direct,What limitation does correlational research have for demonstrating causation?,psychology,127,ANN random,psychology,127,1,1,1,1,1.0,1
+Causality,direct,What limitation does correlational research have for demonstrating causation?,psychology,127,ANN mixed,psychology,127,1,1,1,1,1.0,1
+Causality,paraphrase,Why does a relationship between two measured variables fail to prove cause and effect?,psychology,127,TF-IDF,psychology,127,1,1,1,1,1.0,1
+Causality,paraphrase,Why does a relationship between two measured variables fail to prove cause and effect?,psychology,127,BM25,psychology,127,1,1,1,1,1.0,1
+Causality,paraphrase,Why does a relationship between two measured variables fail to prove cause and effect?,psychology,127,MiniLM,psychology,127,1,1,1,1,1.0,1
+Causality,paraphrase,Why does a relationship between two measured variables fail to prove cause and effect?,psychology,127,Hybrid,psychology,127,1,1,1,1,1.0,1
+Causality,paraphrase,Why does a relationship between two measured variables fail to prove cause and effect?,psychology,127,ANN random,psychology,127,1,1,1,1,1.0,1
+Causality,paraphrase,Why does a relationship between two measured variables fail to prove cause and effect?,psychology,127,ANN mixed,psychology,127,1,1,1,1,1.0,1
+Causality,scenario,Students who sleep longer get higher scores. Can I conclude from this association alone that extra sleep caused the improvement?,psychology,127,TF-IDF,psychology,250,0,0,0,0,0.0,0
+Causality,scenario,Students who sleep longer get higher scores. Can I conclude from this association alone that extra sleep caused the improvement?,psychology,127,BM25,psychology,450,0,0,0,0,0.0,0
+Causality,scenario,Students who sleep longer get higher scores. Can I conclude from this association alone that extra sleep caused the improvement?,psychology,127,MiniLM,psychology,248,0,0,0,0,0.0,0
+Causality,scenario,Students who sleep longer get higher scores. Can I conclude from this association alone that extra sleep caused the improvement?,psychology,127,Hybrid,psychology,248,0,0,0,0,0.0,0
+Causality,scenario,Students who sleep longer get higher scores. Can I conclude from this association alone that extra sleep caused the improvement?,psychology,127,ANN random,psychology,248,0,0,0,0,0.0,0
+Causality,scenario,Students who sleep longer get higher scores. Can I conclude from this association alone that extra sleep caused the improvement?,psychology,127,ANN mixed,psychology,248,0,0,0,0,0.0,0
+Manipulation,direct,How are independent and dependent variables defined in an experiment?,psychology,128,TF-IDF,deep_learning,146,2,0,1,1,0.5,1
+Manipulation,direct,How are independent and dependent variables defined in an experiment?,psychology,128,BM25,psychology,128,1,1,1,1,1.0,1
+Manipulation,direct,How are independent and dependent variables defined in an experiment?,psychology,128,MiniLM,psychology,129,2,0,1,1,0.5,1
+Manipulation,direct,How are independent and dependent variables defined in an experiment?,psychology,128,Hybrid,psychology,128,1,1,1,1,1.0,1
+Manipulation,direct,How are independent and dependent variables defined in an experiment?,psychology,128,ANN random,psychology,133,2,0,1,1,0.5,1
+Manipulation,direct,How are independent and dependent variables defined in an experiment?,psychology,128,ANN mixed,psychology,128,1,1,1,1,1.0,1
+Manipulation,paraphrase,Which factor does the researcher change and which outcome is measured?,psychology,128,TF-IDF,deep_learning,1402,0,0,0,0,0.0,0
+Manipulation,paraphrase,Which factor does the researcher change and which outcome is measured?,psychology,128,BM25,psychology,126,0,0,0,0,0.0,0
+Manipulation,paraphrase,Which factor does the researcher change and which outcome is measured?,psychology,128,MiniLM,psychology,109,5,0,0,1,0.2,1
+Manipulation,paraphrase,Which factor does the researcher change and which outcome is measured?,psychology,128,Hybrid,psychology,126,12,0,0,0,0.08333333333333333,1
+Manipulation,paraphrase,Which factor does the researcher change and which outcome is measured?,psychology,128,ANN random,psychology,126,13,0,0,0,0.07692307692307693,1
+Manipulation,paraphrase,Which factor does the researcher change and which outcome is measured?,psychology,128,ANN mixed,psychology,109,10,0,0,0,0.1,1
+Manipulation,scenario,I change the amount of light and record reading speed. How do I label the input and the outcome?,psychology,128,TF-IDF,deep_learning,1422,0,0,0,0,0.0,0
+Manipulation,scenario,I change the amount of light and record reading speed. How do I label the input and the outcome?,psychology,128,BM25,deep_learning,1422,0,0,0,0,0.0,0
+Manipulation,scenario,I change the amount of light and record reading speed. How do I label the input and the outcome?,psychology,128,MiniLM,deep_learning,1894,0,0,0,0,0.0,0
+Manipulation,scenario,I change the amount of light and record reading speed. How do I label the input and the outcome?,psychology,128,Hybrid,deep_learning,2649,0,0,0,0,0.0,0
+Manipulation,scenario,I change the amount of light and record reading speed. How do I label the input and the outcome?,psychology,128,ANN random,deep_learning,2649,0,0,0,0,0.0,0
+Manipulation,scenario,I change the amount of light and record reading speed. How do I label the input and the outcome?,psychology,128,ANN mixed,deep_learning,1894,0,0,0,0,0.0,0
+Blinding,direct,Who is blind to condition in a double-blind experiment?,psychology,135,TF-IDF,psychology,135,1,1,1,1,1.0,1
+Blinding,direct,Who is blind to condition in a double-blind experiment?,psychology,135,BM25,psychology,135,1,1,1,1,1.0,1
+Blinding,direct,Who is blind to condition in a double-blind experiment?,psychology,135,MiniLM,psychology,135,1,1,1,1,1.0,1
+Blinding,direct,Who is blind to condition in a double-blind experiment?,psychology,135,Hybrid,psychology,135,1,1,1,1,1.0,1
+Blinding,direct,Who is blind to condition in a double-blind experiment?,psychology,135,ANN random,psychology,135,1,1,1,1,1.0,1
+Blinding,direct,Who is blind to condition in a double-blind experiment?,psychology,135,ANN mixed,psychology,135,1,1,1,1,1.0,1
+Blinding,paraphrase,In what design do both participants and researchers lack knowledge of group assignment?,psychology,135,TF-IDF,psychology,129,16,0,0,0,0.0625,1
+Blinding,paraphrase,In what design do both participants and researchers lack knowledge of group assignment?,psychology,135,BM25,psychology,129,18,0,0,0,0.05555555555555555,1
+Blinding,paraphrase,In what design do both participants and researchers lack knowledge of group assignment?,psychology,135,MiniLM,psychology,739,0,0,0,0,0.0,0
+Blinding,paraphrase,In what design do both participants and researchers lack knowledge of group assignment?,psychology,135,Hybrid,psychology,129,14,0,0,0,0.07142857142857142,1
+Blinding,paraphrase,In what design do both participants and researchers lack knowledge of group assignment?,psychology,135,ANN random,psychology,129,9,0,0,0,0.1111111111111111,1
+Blinding,paraphrase,In what design do both participants and researchers lack knowledge of group assignment?,psychology,135,ANN mixed,psychology,129,7,0,0,0,0.14285714285714285,1
+Blinding,scenario,Neither the person handing out the pills nor the volunteer knows which is the placebo. What is this setup called?,psychology,135,TF-IDF,psychology,687,0,0,0,0,0.0,0
+Blinding,scenario,Neither the person handing out the pills nor the volunteer knows which is the placebo. What is this setup called?,psychology,135,BM25,psychology,687,0,0,0,0,0.0,0
+Blinding,scenario,Neither the person handing out the pills nor the volunteer knows which is the placebo. What is this setup called?,psychology,135,MiniLM,psychology,687,15,0,0,0,0.06666666666666667,1
+Blinding,scenario,Neither the person handing out the pills nor the volunteer knows which is the placebo. What is this setup called?,psychology,135,Hybrid,psychology,687,7,0,0,0,0.14285714285714285,1
+Blinding,scenario,Neither the person handing out the pills nor the volunteer knows which is the placebo. What is this setup called?,psychology,135,ANN random,psychology,687,9,0,0,0,0.1111111111111111,1
+Blinding,scenario,Neither the person handing out the pills nor the volunteer knows which is the placebo. What is this setup called?,psychology,135,ANN mixed,psychology,672,11,0,0,0,0.09090909090909091,1
+Adaptation,direct,What is sensory adaptation after constant exposure?,psychology,226,TF-IDF,psychology,226,1,1,1,1,1.0,1
+Adaptation,direct,What is sensory adaptation after constant exposure?,psychology,226,BM25,psychology,226,1,1,1,1,1.0,1
+Adaptation,direct,What is sensory adaptation after constant exposure?,psychology,226,MiniLM,psychology,226,1,1,1,1,1.0,1
+Adaptation,direct,What is sensory adaptation after constant exposure?,psychology,226,Hybrid,psychology,226,1,1,1,1,1.0,1
+Adaptation,direct,What is sensory adaptation after constant exposure?,psychology,226,ANN random,psychology,226,1,1,1,1,1.0,1
+Adaptation,direct,What is sensory adaptation after constant exposure?,psychology,226,ANN mixed,psychology,226,1,1,1,1,1.0,1
+Adaptation,paraphrase,Why does a continuous sensation get weaker over time?,psychology,226,TF-IDF,deep_learning,2845,0,0,0,0,0.0,0
+Adaptation,paraphrase,Why does a continuous sensation get weaker over time?,psychology,226,BM25,deep_learning,2845,0,0,0,0,0.0,0
+Adaptation,paraphrase,Why does a continuous sensation get weaker over time?,psychology,226,MiniLM,psychology,226,1,1,1,1,1.0,1
+Adaptation,paraphrase,Why does a continuous sensation get weaker over time?,psychology,226,Hybrid,psychology,235,10,0,0,0,0.1,1
+Adaptation,paraphrase,Why does a continuous sensation get weaker over time?,psychology,226,ANN random,psychology,193,20,0,0,0,0.05,1
+Adaptation,paraphrase,Why does a continuous sensation get weaker over time?,psychology,226,ANN mixed,psychology,226,1,1,1,1,1.0,1
+Adaptation,scenario,The pool feels cold at first but I stop noticing it after a while. Which process explains this?,psychology,226,TF-IDF,psychology,226,1,1,1,1,1.0,1
+Adaptation,scenario,The pool feels cold at first but I stop noticing it after a while. Which process explains this?,psychology,226,BM25,psychology,226,1,1,1,1,1.0,1
+Adaptation,scenario,The pool feels cold at first but I stop noticing it after a while. Which process explains this?,psychology,226,MiniLM,psychology,226,1,1,1,1,1.0,1
+Adaptation,scenario,The pool feels cold at first but I stop noticing it after a while. Which process explains this?,psychology,226,Hybrid,psychology,226,1,1,1,1,1.0,1
+Adaptation,scenario,The pool feels cold at first but I stop noticing it after a while. Which process explains this?,psychology,226,ANN random,psychology,226,1,1,1,1,1.0,1
+Adaptation,scenario,The pool feels cold at first but I stop noticing it after a while. Which process explains this?,psychology,226,ANN mixed,psychology,226,1,1,1,1,1.0,1
+Biological clock,direct,What daily cycle does the circadian rhythm guide?,psychology,241,TF-IDF,psychology,241,1,1,1,1,1.0,1
+Biological clock,direct,What daily cycle does the circadian rhythm guide?,psychology,241,BM25,psychology,241,1,1,1,1,1.0,1
+Biological clock,direct,What daily cycle does the circadian rhythm guide?,psychology,241,MiniLM,psychology,241,1,1,1,1,1.0,1
+Biological clock,direct,What daily cycle does the circadian rhythm guide?,psychology,241,Hybrid,psychology,241,1,1,1,1,1.0,1
+Biological clock,direct,What daily cycle does the circadian rhythm guide?,psychology,241,ANN random,psychology,241,1,1,1,1,1.0,1
+Biological clock,direct,What daily cycle does the circadian rhythm guide?,psychology,241,ANN mixed,psychology,241,1,1,1,1,1.0,1
+Biological clock,paraphrase,Which internal biological rhythm regulates when we sleep and wake?,psychology,241,TF-IDF,psychology,241,1,1,1,1,1.0,1
+Biological clock,paraphrase,Which internal biological rhythm regulates when we sleep and wake?,psychology,241,BM25,psychology,241,1,1,1,1,1.0,1
+Biological clock,paraphrase,Which internal biological rhythm regulates when we sleep and wake?,psychology,241,MiniLM,psychology,250,2,0,1,1,0.5,1
+Biological clock,paraphrase,Which internal biological rhythm regulates when we sleep and wake?,psychology,241,Hybrid,psychology,241,1,1,1,1,1.0,1
+Biological clock,paraphrase,Which internal biological rhythm regulates when we sleep and wake?,psychology,241,ANN random,psychology,241,1,1,1,1,1.0,1
+Biological clock,paraphrase,Which internal biological rhythm regulates when we sleep and wake?,psychology,241,ANN mixed,psychology,241,1,1,1,1,1.0,1
+Biological clock,scenario,I tend to get sleepy around the same time every night. What roughly day-long rhythm helps explain that?,psychology,241,TF-IDF,psychology,241,1,1,1,1,1.0,1
+Biological clock,scenario,I tend to get sleepy around the same time every night. What roughly day-long rhythm helps explain that?,psychology,241,BM25,psychology,241,1,1,1,1,1.0,1
+Biological clock,scenario,I tend to get sleepy around the same time every night. What roughly day-long rhythm helps explain that?,psychology,241,MiniLM,psychology,243,3,0,1,1,0.3333333333333333,1
+Biological clock,scenario,I tend to get sleepy around the same time every night. What roughly day-long rhythm helps explain that?,psychology,241,Hybrid,psychology,241,1,1,1,1,1.0,1
+Biological clock,scenario,I tend to get sleepy around the same time every night. What roughly day-long rhythm helps explain that?,psychology,241,ANN random,psychology,241,1,1,1,1,1.0,1
+Biological clock,scenario,I tend to get sleepy around the same time every night. What roughly day-long rhythm helps explain that?,psychology,241,ANN mixed,psychology,282,3,0,1,1,0.3333333333333333,1
+Active memory,direct,How does working memory differ from short-term storage?,psychology,384,TF-IDF,psychology,383,14,0,0,0,0.07142857142857142,1
+Active memory,direct,How does working memory differ from short-term storage?,psychology,384,BM25,psychology,378,16,0,0,0,0.0625,1
+Active memory,direct,How does working memory differ from short-term storage?,psychology,384,MiniLM,psychology,384,1,1,1,1,1.0,1
+Active memory,direct,How does working memory differ from short-term storage?,psychology,384,Hybrid,psychology,425,4,0,0,1,0.25,1
+Active memory,direct,How does working memory differ from short-term storage?,psychology,384,ANN random,psychology,378,12,0,0,0,0.08333333333333333,1
+Active memory,direct,How does working memory differ from short-term storage?,psychology,384,ANN mixed,psychology,378,5,0,0,1,0.2,1
+Active memory,paraphrase,Which mental operations help us manipulate temporarily held information?,psychology,384,TF-IDF,psychology,293,3,0,1,1,0.3333333333333333,1
+Active memory,paraphrase,Which mental operations help us manipulate temporarily held information?,psychology,384,BM25,psychology,293,3,0,1,1,0.3333333333333333,1
+Active memory,paraphrase,Which mental operations help us manipulate temporarily held information?,psychology,384,MiniLM,psychology,410,0,0,0,0,0.0,0
+Active memory,paraphrase,Which mental operations help us manipulate temporarily held information?,psychology,384,Hybrid,psychology,384,1,1,1,1,1.0,1
+Active memory,paraphrase,Which mental operations help us manipulate temporarily held information?,psychology,384,ANN random,psychology,384,1,1,1,1,1.0,1
+Active memory,paraphrase,Which mental operations help us manipulate temporarily held information?,psychology,384,ANN mixed,psychology,74,10,0,0,0,0.1,1
+Active memory,scenario,"When I rearrange digits in my head instead of just remembering them, which memory process am I using?",psychology,384,TF-IDF,psychology,383,0,0,0,0,0.0,0
+Active memory,scenario,"When I rearrange digits in my head instead of just remembering them, which memory process am I using?",psychology,384,BM25,psychology,386,0,0,0,0,0.0,0
+Active memory,scenario,"When I rearrange digits in my head instead of just remembering them, which memory process am I using?",psychology,384,MiniLM,deep_learning,1101,3,0,1,1,0.3333333333333333,1
+Active memory,scenario,"When I rearrange digits in my head instead of just remembering them, which memory process am I using?",psychology,384,Hybrid,psychology,386,6,0,0,0,0.16666666666666666,1
+Active memory,scenario,"When I rearrange digits in my head instead of just remembering them, which memory process am I using?",psychology,384,ANN random,psychology,386,13,0,0,0,0.07692307692307693,1
+Active memory,scenario,"When I rearrange digits in my head instead of just remembering them, which memory process am I using?",psychology,384,ANN mixed,psychology,402,10,0,0,0,0.1,1
+Distributed study,direct,What does the spacing effect predict about equal amounts of study time?,psychology,394,TF-IDF,psychology,394,1,1,1,1,1.0,1
+Distributed study,direct,What does the spacing effect predict about equal amounts of study time?,psychology,394,BM25,psychology,394,1,1,1,1,1.0,1
+Distributed study,direct,What does the spacing effect predict about equal amounts of study time?,psychology,394,MiniLM,psychology,394,1,1,1,1,1.0,1
+Distributed study,direct,What does the spacing effect predict about equal amounts of study time?,psychology,394,Hybrid,psychology,394,1,1,1,1,1.0,1
+Distributed study,direct,What does the spacing effect predict about equal amounts of study time?,psychology,394,ANN random,psychology,394,1,1,1,1,1.0,1
+Distributed study,direct,What does the spacing effect predict about equal amounts of study time?,psychology,394,ANN mixed,psychology,394,1,1,1,1,1.0,1
+Distributed study,paraphrase,Why can spreading practice across several sessions improve learning?,psychology,394,TF-IDF,psychology,662,2,0,1,1,0.5,1
+Distributed study,paraphrase,Why can spreading practice across several sessions improve learning?,psychology,394,BM25,psychology,394,1,1,1,1,1.0,1
+Distributed study,paraphrase,Why can spreading practice across several sessions improve learning?,psychology,394,MiniLM,psychology,394,1,1,1,1,1.0,1
+Distributed study,paraphrase,Why can spreading practice across several sessions improve learning?,psychology,394,Hybrid,psychology,394,1,1,1,1,1.0,1
+Distributed study,paraphrase,Why can spreading practice across several sessions improve learning?,psychology,394,ANN random,psychology,394,1,1,1,1,1.0,1
+Distributed study,paraphrase,Why can spreading practice across several sessions improve learning?,psychology,394,ANN mixed,psychology,47,2,0,1,1,0.5,1
+Distributed study,scenario,I have three hours to revise. Why might an hour a day for three days beat a single long session?,psychology,394,TF-IDF,python,182,0,0,0,0,0.0,0
+Distributed study,scenario,I have three hours to revise. Why might an hour a day for three days beat a single long session?,psychology,394,BM25,python,182,0,0,0,0,0.0,0
+Distributed study,scenario,I have three hours to revise. Why might an hour a day for three days beat a single long session?,psychology,394,MiniLM,psychology,777,10,0,0,0,0.1,1
+Distributed study,scenario,I have three hours to revise. Why might an hour a day for three days beat a single long session?,psychology,394,Hybrid,deep_learning,2987,20,0,0,0,0.05,1
+Distributed study,scenario,I have three hours to revise. Why might an hour a day for three days beat a single long session?,psychology,394,ANN random,deep_learning,2987,18,0,0,0,0.05555555555555555,1
+Distributed study,scenario,I have three hours to revise. Why might an hour a day for three days beat a single long session?,psychology,394,ANN mixed,psychology,704,9,0,0,0,0.1111111111111111,1
+List recall,direct,Which parts of a list are recalled best on the serial position curve?,psychology,398,TF-IDF,psychology,398,1,1,1,1,1.0,1
+List recall,direct,Which parts of a list are recalled best on the serial position curve?,psychology,398,BM25,psychology,398,1,1,1,1,1.0,1
+List recall,direct,Which parts of a list are recalled best on the serial position curve?,psychology,398,MiniLM,psychology,398,1,1,1,1,1.0,1
+List recall,direct,Which parts of a list are recalled best on the serial position curve?,psychology,398,Hybrid,psychology,398,1,1,1,1,1.0,1
+List recall,direct,Which parts of a list are recalled best on the serial position curve?,psychology,398,ANN random,psychology,398,1,1,1,1,1.0,1
+List recall,direct,Which parts of a list are recalled best on the serial position curve?,psychology,398,ANN mixed,psychology,398,1,1,1,1,1.0,1
+List recall,paraphrase,How does an item's place in a sequence affect later recall?,psychology,398,TF-IDF,psychology,768,0,0,0,0,0.0,0
+List recall,paraphrase,How does an item's place in a sequence affect later recall?,psychology,398,BM25,deep_learning,1191,0,0,0,0,0.0,0
+List recall,paraphrase,How does an item's place in a sequence affect later recall?,psychology,398,MiniLM,deep_learning,1053,2,0,1,1,0.5,1
+List recall,paraphrase,How does an item's place in a sequence affect later recall?,psychology,398,Hybrid,deep_learning,1041,4,0,0,1,0.25,1
+List recall,paraphrase,How does an item's place in a sequence affect later recall?,psychology,398,ANN random,deep_learning,1041,14,0,0,0,0.07142857142857142,1
+List recall,paraphrase,How does an item's place in a sequence affect later recall?,psychology,398,ANN mixed,deep_learning,965,9,0,0,0,0.1111111111111111,1
+List recall,scenario,I remember the first and last words on the flashcards but forget the middle. What pattern is this?,psychology,398,TF-IDF,psychology,398,1,1,1,1,1.0,1
+List recall,scenario,I remember the first and last words on the flashcards but forget the middle. What pattern is this?,psychology,398,BM25,psychology,398,1,1,1,1,1.0,1
+List recall,scenario,I remember the first and last words on the flashcards but forget the middle. What pattern is this?,psychology,398,MiniLM,python,110,3,0,1,1,0.3333333333333333,1
+List recall,scenario,I remember the first and last words on the flashcards but forget the middle. What pattern is this?,psychology,398,Hybrid,psychology,398,1,1,1,1,1.0,1
+List recall,scenario,I remember the first and last words on the flashcards but forget the middle. What pattern is this?,psychology,398,ANN random,psychology,398,1,1,1,1,1.0,1
+List recall,scenario,I remember the first and last words on the flashcards but forget the middle. What pattern is this?,psychology,398,ANN mixed,psychology,384,5,0,0,1,0.2,1
+Ease of recall,direct,How does the availability heuristic affect estimates of frequency?,psychology,410,TF-IDF,psychology,415,4,0,0,1,0.25,1
+Ease of recall,direct,How does the availability heuristic affect estimates of frequency?,psychology,410,BM25,psychology,415,4,0,0,1,0.25,1
+Ease of recall,direct,How does the availability heuristic affect estimates of frequency?,psychology,410,MiniLM,deep_learning,1207,0,0,0,0,0.0,0
+Ease of recall,direct,How does the availability heuristic affect estimates of frequency?,psychology,410,Hybrid,psychology,416,4,0,0,1,0.25,1
+Ease of recall,direct,How does the availability heuristic affect estimates of frequency?,psychology,410,ANN random,psychology,415,3,0,1,1,0.3333333333333333,1
+Ease of recall,direct,How does the availability heuristic affect estimates of frequency?,psychology,410,ANN mixed,deep_learning,1207,11,0,0,0,0.09090909090909091,1
+Ease of recall,paraphrase,Why do events that are easy to remember seem more common?,psychology,410,TF-IDF,psychology,410,1,1,1,1,1.0,1
+Ease of recall,paraphrase,Why do events that are easy to remember seem more common?,psychology,410,BM25,psychology,410,1,1,1,1,1.0,1
+Ease of recall,paraphrase,Why do events that are easy to remember seem more common?,psychology,410,MiniLM,psychology,410,1,1,1,1,1.0,1
+Ease of recall,paraphrase,Why do events that are easy to remember seem more common?,psychology,410,Hybrid,psychology,410,1,1,1,1,1.0,1
+Ease of recall,paraphrase,Why do events that are easy to remember seem more common?,psychology,410,ANN random,psychology,410,1,1,1,1,1.0,1
+Ease of recall,paraphrase,Why do events that are easy to remember seem more common?,psychology,410,ANN mixed,psychology,410,1,1,1,1,1.0,1
+Ease of recall,scenario,After seeing a series of local crime stories I overestimate the crime rate. Which shortcut could explain this?,psychology,410,TF-IDF,psychology,549,2,0,1,1,0.5,1
+Ease of recall,scenario,After seeing a series of local crime stories I overestimate the crime rate. Which shortcut could explain this?,psychology,410,BM25,psychology,410,1,1,1,1,1.0,1
+Ease of recall,scenario,After seeing a series of local crime stories I overestimate the crime rate. Which shortcut could explain this?,psychology,410,MiniLM,deep_learning,271,3,0,1,1,0.3333333333333333,1
+Ease of recall,scenario,After seeing a series of local crime stories I overestimate the crime rate. Which shortcut could explain this?,psychology,410,Hybrid,psychology,410,1,1,1,1,1.0,1
+Ease of recall,scenario,After seeing a series of local crime stories I overestimate the crime rate. Which shortcut could explain this?,psychology,410,ANN random,psychology,410,1,1,1,1,1.0,1
+Ease of recall,scenario,After seeing a series of local crime stories I overestimate the crime rate. Which shortcut could explain this?,psychology,410,ANN mixed,psychology,417,8,0,0,0,0.125,1
+Belief checking,direct,How do schemas contribute to confirmation bias?,psychology,411,TF-IDF,psychology,411,1,1,1,1,1.0,1
+Belief checking,direct,How do schemas contribute to confirmation bias?,psychology,411,BM25,psychology,411,1,1,1,1,1.0,1
+Belief checking,direct,How do schemas contribute to confirmation bias?,psychology,411,MiniLM,psychology,411,1,1,1,1,1.0,1
+Belief checking,direct,How do schemas contribute to confirmation bias?,psychology,411,Hybrid,psychology,411,1,1,1,1,1.0,1
+Belief checking,direct,How do schemas contribute to confirmation bias?,psychology,411,ANN random,psychology,411,1,1,1,1,1.0,1
+Belief checking,direct,How do schemas contribute to confirmation bias?,psychology,411,ANN mixed,psychology,411,1,1,1,1,1.0,1
+Belief checking,paraphrase,Why do people seek evidence supporting existing beliefs and ignore conflicting facts?,psychology,411,TF-IDF,psychology,552,10,0,0,0,0.1,1
+Belief checking,paraphrase,Why do people seek evidence supporting existing beliefs and ignore conflicting facts?,psychology,411,BM25,psychology,552,12,0,0,0,0.08333333333333333,1
+Belief checking,paraphrase,Why do people seek evidence supporting existing beliefs and ignore conflicting facts?,psychology,411,MiniLM,psychology,21,14,0,0,0,0.07142857142857142,1
+Belief checking,paraphrase,Why do people seek evidence supporting existing beliefs and ignore conflicting facts?,psychology,411,Hybrid,psychology,114,19,0,0,0,0.05263157894736842,1
+Belief checking,paraphrase,Why do people seek evidence supporting existing beliefs and ignore conflicting facts?,psychology,411,ANN random,psychology,114,9,0,0,0,0.1111111111111111,1
+Belief checking,paraphrase,Why do people seek evidence supporting existing beliefs and ignore conflicting facts?,psychology,411,ANN mixed,psychology,21,12,0,0,0,0.08333333333333333,1
+Belief checking,scenario,I search only for examples that fit my theory. Which bias am I showing?,psychology,411,TF-IDF,deep_learning,170,0,0,0,0,0.0,0
+Belief checking,scenario,I search only for examples that fit my theory. Which bias am I showing?,psychology,411,BM25,deep_learning,66,0,0,0,0,0.0,0
+Belief checking,scenario,I search only for examples that fit my theory. Which bias am I showing?,psychology,411,MiniLM,psychology,105,0,0,0,0,0.0,0
+Belief checking,scenario,I search only for examples that fit my theory. Which bias am I showing?,psychology,411,Hybrid,deep_learning,1821,0,0,0,0,0.0,0
+Belief checking,scenario,I search only for examples that fit my theory. Which bias am I showing?,psychology,411,ANN random,deep_learning,2253,0,0,0,0,0.0,0
+Belief checking,scenario,I search only for examples that fit my theory. Which bias am I showing?,psychology,411,ANN mixed,psychology,342,0,0,0,0,0.0,0
+Attribution,direct,What is the fundamental attribution error when judging another person?,psychology,709,TF-IDF,psychology,709,1,1,1,1,1.0,1
+Attribution,direct,What is the fundamental attribution error when judging another person?,psychology,709,BM25,psychology,709,1,1,1,1,1.0,1
+Attribution,direct,What is the fundamental attribution error when judging another person?,psychology,709,MiniLM,psychology,709,1,1,1,1,1.0,1
+Attribution,direct,What is the fundamental attribution error when judging another person?,psychology,709,Hybrid,psychology,709,1,1,1,1,1.0,1
+Attribution,direct,What is the fundamental attribution error when judging another person?,psychology,709,ANN random,psychology,709,1,1,1,1,1.0,1
+Attribution,direct,What is the fundamental attribution error when judging another person?,psychology,709,ANN mixed,psychology,709,1,1,1,1,1.0,1
+Attribution,paraphrase,Why might we give personality too much credit and ignore circumstances?,psychology,709,TF-IDF,deep_learning,1456,0,0,0,0,0.0,0
+Attribution,paraphrase,Why might we give personality too much credit and ignore circumstances?,psychology,709,BM25,deep_learning,1456,0,0,0,0,0.0,0
+Attribution,paraphrase,Why might we give personality too much credit and ignore circumstances?,psychology,709,MiniLM,psychology,537,3,0,1,1,0.3333333333333333,1
+Attribution,paraphrase,Why might we give personality too much credit and ignore circumstances?,psychology,709,Hybrid,psychology,537,9,0,0,0,0.1111111111111111,1
+Attribution,paraphrase,Why might we give personality too much credit and ignore circumstances?,psychology,709,ANN random,psychology,537,17,0,0,0,0.058823529411764705,1
+Attribution,paraphrase,Why might we give personality too much credit and ignore circumstances?,psychology,709,ANN mixed,psychology,709,1,1,1,1,1.0,1
+Attribution,scenario,A classmate comes late and I assume laziness without considering a traffic jam. What judgment error is this?,psychology,709,TF-IDF,psychology,425,0,0,0,0,0.0,0
+Attribution,scenario,A classmate comes late and I assume laziness without considering a traffic jam. What judgment error is this?,psychology,709,BM25,psychology,425,0,0,0,0,0.0,0
+Attribution,scenario,A classmate comes late and I assume laziness without considering a traffic jam. What judgment error is this?,psychology,709,MiniLM,psychology,414,5,0,0,1,0.2,1
+Attribution,scenario,A classmate comes late and I assume laziness without considering a traffic jam. What judgment error is this?,psychology,709,Hybrid,psychology,417,11,0,0,0,0.09090909090909091,1
+Attribution,scenario,A classmate comes late and I assume laziness without considering a traffic jam. What judgment error is this?,psychology,709,ANN random,psychology,545,16,0,0,0,0.0625,1
+Attribution,scenario,A classmate comes late and I assume laziness without considering a traffic jam. What judgment error is this?,psychology,709,ANN mixed,psychology,357,5,0,0,1,0.2,1
+Dissonance,direct,What discomfort is described as cognitive dissonance?,psychology,711,TF-IDF,psychology,711,1,1,1,1,1.0,1
+Dissonance,direct,What discomfort is described as cognitive dissonance?,psychology,711,BM25,psychology,711,1,1,1,1,1.0,1
+Dissonance,direct,What discomfort is described as cognitive dissonance?,psychology,711,MiniLM,psychology,713,2,0,1,1,0.5,1
+Dissonance,direct,What discomfort is described as cognitive dissonance?,psychology,711,Hybrid,psychology,711,1,1,1,1,1.0,1
+Dissonance,direct,What discomfort is described as cognitive dissonance?,psychology,711,ANN random,psychology,711,1,1,1,1,1.0,1
+Dissonance,direct,What discomfort is described as cognitive dissonance?,psychology,711,ANN mixed,psychology,711,1,1,1,1,1.0,1
+Dissonance,paraphrase,Why might we feel uneasy when our actions conflict with our attitudes?,psychology,711,TF-IDF,psychology,710,2,0,1,1,0.5,1
+Dissonance,paraphrase,Why might we feel uneasy when our actions conflict with our attitudes?,psychology,711,BM25,psychology,548,2,0,1,1,0.5,1
+Dissonance,paraphrase,Why might we feel uneasy when our actions conflict with our attitudes?,psychology,711,MiniLM,psychology,714,13,0,0,0,0.07692307692307693,1
+Dissonance,paraphrase,Why might we feel uneasy when our actions conflict with our attitudes?,psychology,711,Hybrid,psychology,710,7,0,0,0,0.14285714285714285,1
+Dissonance,paraphrase,Why might we feel uneasy when our actions conflict with our attitudes?,psychology,711,ANN random,psychology,711,1,1,1,1,1.0,1
+Dissonance,paraphrase,Why might we feel uneasy when our actions conflict with our attitudes?,psychology,711,ANN mixed,psychology,714,7,0,0,0,0.14285714285714285,1
+Dissonance,scenario,I value honesty but deliberately lied and now feel uncomfortable. What psychological process describes this?,psychology,711,TF-IDF,deep_learning,2841,0,0,0,0,0.0,0
+Dissonance,scenario,I value honesty but deliberately lied and now feel uncomfortable. What psychological process describes this?,psychology,711,BM25,deep_learning,2841,0,0,0,0,0.0,0
+Dissonance,scenario,I value honesty but deliberately lied and now feel uncomfortable. What psychological process describes this?,psychology,711,MiniLM,psychology,110,0,0,0,0,0.0,0
+Dissonance,scenario,I value honesty but deliberately lied and now feel uncomfortable. What psychological process describes this?,psychology,711,Hybrid,psychology,277,0,0,0,0,0.0,0
+Dissonance,scenario,I value honesty but deliberately lied and now feel uncomfortable. What psychological process describes this?,psychology,711,ANN random,psychology,277,0,0,0,0,0.0,0
+Dissonance,scenario,I value honesty but deliberately lied and now feel uncomfortable. What psychological process describes this?,psychology,711,ANN mixed,psychology,712,0,0,0,0,0.0,0
+Forgetting,direct,What does the forgetting curve suggest about when to review material?,psychology,391,TF-IDF,psychology,393,2,0,1,1,0.5,1
+Forgetting,direct,What does the forgetting curve suggest about when to review material?,psychology,391,BM25,psychology,393,2,0,1,1,0.5,1
+Forgetting,direct,What does the forgetting curve suggest about when to review material?,psychology,391,MiniLM,psychology,387,3,0,1,1,0.3333333333333333,1
+Forgetting,direct,What does the forgetting curve suggest about when to review material?,psychology,391,Hybrid,psychology,393,2,0,1,1,0.5,1
+Forgetting,direct,What does the forgetting curve suggest about when to review material?,psychology,391,ANN random,psychology,393,2,0,1,1,0.5,1
+Forgetting,direct,What does the forgetting curve suggest about when to review material?,psychology,391,ANN mixed,psychology,393,2,0,1,1,0.5,1
+Forgetting,paraphrase,Why should we revisit new information soon after learning it?,psychology,391,TF-IDF,deep_learning,1771,0,0,0,0,0.0,0
+Forgetting,paraphrase,Why should we revisit new information soon after learning it?,psychology,391,BM25,deep_learning,1771,0,0,0,0,0.0,0
+Forgetting,paraphrase,Why should we revisit new information soon after learning it?,psychology,391,MiniLM,psychology,47,9,0,0,0,0.1111111111111111,1
+Forgetting,paraphrase,Why should we revisit new information soon after learning it?,psychology,391,Hybrid,psychology,390,0,0,0,0,0.0,0
+Forgetting,paraphrase,Why should we revisit new information soon after learning it?,psychology,391,ANN random,psychology,390,0,0,0,0,0.0,0
+Forgetting,paraphrase,Why should we revisit new information soon after learning it?,psychology,391,ANN mixed,psychology,379,0,0,0,0,0.0,0
+Forgetting,scenario,I learned a new vocabulary list today. Why might waiting weeks before my first review cost me so many words?,psychology,391,TF-IDF,deep_learning,1808,0,0,0,0,0.0,0
+Forgetting,scenario,I learned a new vocabulary list today. Why might waiting weeks before my first review cost me so many words?,psychology,391,BM25,deep_learning,1808,0,0,0,0,0.0,0
+Forgetting,scenario,I learned a new vocabulary list today. Why might waiting weeks before my first review cost me so many words?,psychology,391,MiniLM,psychology,398,0,0,0,0,0.0,0
+Forgetting,scenario,I learned a new vocabulary list today. Why might waiting weeks before my first review cost me so many words?,psychology,391,Hybrid,deep_learning,1808,0,0,0,0,0.0,0
+Forgetting,scenario,I learned a new vocabulary list today. Why might waiting weeks before my first review cost me so many words?,psychology,391,ANN random,deep_learning,1808,0,0,0,0,0.0,0
+Forgetting,scenario,I learned a new vocabulary list today. Why might waiting weeks before my first review cost me so many words?,psychology,391,ANN mixed,psychology,398,0,0,0,0,0.0,0
+Expectations,direct,What is the role of expectation in placebo effects?,psychology,687,TF-IDF,psychology,687,1,1,1,1,1.0,1
+Expectations,direct,What is the role of expectation in placebo effects?,psychology,687,BM25,psychology,687,1,1,1,1,1.0,1
+Expectations,direct,What is the role of expectation in placebo effects?,psychology,687,MiniLM,psychology,687,1,1,1,1,1.0,1
+Expectations,direct,What is the role of expectation in placebo effects?,psychology,687,Hybrid,psychology,687,1,1,1,1,1.0,1
+Expectations,direct,What is the role of expectation in placebo effects?,psychology,687,ANN random,psychology,687,1,1,1,1,1.0,1
+Expectations,direct,What is the role of expectation in placebo effects?,psychology,687,ANN mixed,psychology,687,1,1,1,1,1.0,1
+Expectations,paraphrase,How can anticipating improvement influence a treatment outcome?,psychology,687,TF-IDF,psychology,687,1,1,1,1,1.0,1
+Expectations,paraphrase,How can anticipating improvement influence a treatment outcome?,psychology,687,BM25,psychology,687,1,1,1,1,1.0,1
+Expectations,paraphrase,How can anticipating improvement influence a treatment outcome?,psychology,687,MiniLM,psychology,687,1,1,1,1,1.0,1
+Expectations,paraphrase,How can anticipating improvement influence a treatment outcome?,psychology,687,Hybrid,psychology,687,1,1,1,1,1.0,1
+Expectations,paraphrase,How can anticipating improvement influence a treatment outcome?,psychology,687,ANN random,psychology,687,1,1,1,1,1.0,1
+Expectations,paraphrase,How can anticipating improvement influence a treatment outcome?,psychology,687,ANN mixed,psychology,687,1,1,1,1,1.0,1
+Expectations,scenario,Someone feels better simply because they believe a treatment will work. What effect could account for this?,psychology,687,TF-IDF,psychology,688,3,0,1,1,0.3333333333333333,1
+Expectations,scenario,Someone feels better simply because they believe a treatment will work. What effect could account for this?,psychology,687,BM25,psychology,686,4,0,0,1,0.25,1
+Expectations,scenario,Someone feels better simply because they believe a treatment will work. What effect could account for this?,psychology,687,MiniLM,psychology,687,1,1,1,1,1.0,1
+Expectations,scenario,Someone feels better simply because they believe a treatment will work. What effect could account for this?,psychology,687,Hybrid,psychology,687,1,1,1,1,1.0,1
+Expectations,scenario,Someone feels better simply because they believe a treatment will work. What effect could account for this?,psychology,687,ANN random,psychology,687,1,1,1,1,1.0,1
+Expectations,scenario,Someone feels better simply because they believe a treatment will work. What effect could account for this?,psychology,687,ANN mixed,psychology,659,2,0,1,1,0.5,1
+Unordered categories,direct,Why use one-hot encoding for roof categories?,deep_learning,101,TF-IDF,deep_learning,330,3,0,1,1,0.3333333333333333,1
+Unordered categories,direct,Why use one-hot encoding for roof categories?,deep_learning,101,BM25,deep_learning,101,1,1,1,1,1.0,1
+Unordered categories,direct,Why use one-hot encoding for roof categories?,deep_learning,101,MiniLM,deep_learning,102,5,0,0,1,0.2,1
+Unordered categories,direct,Why use one-hot encoding for roof categories?,deep_learning,101,Hybrid,deep_learning,330,4,0,0,1,0.25,1
+Unordered categories,direct,Why use one-hot encoding for roof categories?,deep_learning,101,ANN random,deep_learning,221,2,0,1,1,0.5,1
+Unordered categories,direct,Why use one-hot encoding for roof categories?,deep_learning,101,ANN mixed,deep_learning,101,1,1,1,1,1.0,1
+Unordered categories,paraphrase,How can binary indicators avoid inventing a numerical order among categories?,deep_learning,101,TF-IDF,deep_learning,324,0,0,0,0,0.0,0
+Unordered categories,paraphrase,How can binary indicators avoid inventing a numerical order among categories?,deep_learning,101,BM25,deep_learning,104,0,0,0,0,0.0,0
+Unordered categories,paraphrase,How can binary indicators avoid inventing a numerical order among categories?,deep_learning,101,MiniLM,deep_learning,221,4,0,0,1,0.25,1
+Unordered categories,paraphrase,How can binary indicators avoid inventing a numerical order among categories?,deep_learning,101,Hybrid,deep_learning,221,4,0,0,1,0.25,1
+Unordered categories,paraphrase,How can binary indicators avoid inventing a numerical order among categories?,deep_learning,101,ANN random,deep_learning,104,4,0,0,1,0.25,1
+Unordered categories,paraphrase,How can binary indicators avoid inventing a numerical order among categories?,deep_learning,101,ANN mixed,psychology,412,5,0,0,1,0.2,1
+Unordered categories,scenario,My housing data labels roof types with numbers and the model treats them as distances. How should I encode them?,deep_learning,101,TF-IDF,deep_learning,96,0,0,0,0,0.0,0
+Unordered categories,scenario,My housing data labels roof types with numbers and the model treats them as distances. How should I encode them?,deep_learning,101,BM25,deep_learning,96,0,0,0,0,0.0,0
+Unordered categories,scenario,My housing data labels roof types with numbers and the model treats them as distances. How should I encode them?,deep_learning,101,MiniLM,deep_learning,102,4,0,0,1,0.25,1
+Unordered categories,scenario,My housing data labels roof types with numbers and the model treats them as distances. How should I encode them?,deep_learning,101,Hybrid,deep_learning,96,8,0,0,0,0.125,1
+Unordered categories,scenario,My housing data labels roof types with numbers and the model treats them as distances. How should I encode them?,deep_learning,101,ANN random,deep_learning,96,15,0,0,0,0.06666666666666667,1
+Unordered categories,scenario,My housing data labels roof types with numbers and the model treats them as distances. How should I encode them?,deep_learning,101,ANN mixed,deep_learning,1871,8,0,0,0,0.125,1
+Training duration,direct,Why is early stopping considered regularization in the weight decay experiment?,deep_learning,215,TF-IDF,deep_learning,215,1,1,1,1,1.0,1
+Training duration,direct,Why is early stopping considered regularization in the weight decay experiment?,deep_learning,215,BM25,deep_learning,215,1,1,1,1,1.0,1
+Training duration,direct,Why is early stopping considered regularization in the weight decay experiment?,deep_learning,215,MiniLM,deep_learning,215,1,1,1,1,1.0,1
+Training duration,direct,Why is early stopping considered regularization in the weight decay experiment?,deep_learning,215,Hybrid,deep_learning,215,1,1,1,1,1.0,1
+Training duration,direct,Why is early stopping considered regularization in the weight decay experiment?,deep_learning,215,ANN random,deep_learning,215,1,1,1,1,1.0,1
+Training duration,direct,Why is early stopping considered regularization in the weight decay experiment?,deep_learning,215,ANN mixed,deep_learning,215,1,1,1,1,1.0,1
+Training duration,paraphrase,Why might ending optimization before convergence help when labels are noisy?,deep_learning,215,TF-IDF,deep_learning,183,0,0,0,0,0.0,0
+Training duration,paraphrase,Why might ending optimization before convergence help when labels are noisy?,deep_learning,215,BM25,deep_learning,183,0,0,0,0,0.0,0
+Training duration,paraphrase,Why might ending optimization before convergence help when labels are noisy?,deep_learning,215,MiniLM,deep_learning,312,4,0,0,1,0.25,1
+Training duration,paraphrase,Why might ending optimization before convergence help when labels are noisy?,deep_learning,215,Hybrid,deep_learning,2280,14,0,0,0,0.07142857142857142,1
+Training duration,paraphrase,Why might ending optimization before convergence help when labels are noisy?,deep_learning,215,ANN random,deep_learning,183,20,0,0,0,0.05,1
+Training duration,paraphrase,Why might ending optimization before convergence help when labels are noisy?,deep_learning,215,ANN mixed,deep_learning,165,3,0,1,1,0.3333333333333333,1
+Training duration,scenario,Validation loss is climbing again while training continues. Why might stopping earlier compete with a weight penalty?,deep_learning,215,TF-IDF,deep_learning,236,3,0,1,1,0.3333333333333333,1
+Training duration,scenario,Validation loss is climbing again while training continues. Why might stopping earlier compete with a weight penalty?,deep_learning,215,BM25,deep_learning,215,1,1,1,1,1.0,1
+Training duration,scenario,Validation loss is climbing again while training continues. Why might stopping earlier compete with a weight penalty?,deep_learning,215,MiniLM,deep_learning,211,14,0,0,0,0.07142857142857142,1
+Training duration,scenario,Validation loss is climbing again while training continues. Why might stopping earlier compete with a weight penalty?,deep_learning,215,Hybrid,deep_learning,211,4,0,0,1,0.25,1
+Training duration,scenario,Validation loss is climbing again while training continues. Why might stopping earlier compete with a weight penalty?,deep_learning,215,ANN random,deep_learning,211,2,0,1,1,0.5,1
+Training duration,scenario,Validation loss is climbing again while training continues. Why might stopping earlier compete with a weight penalty?,deep_learning,215,ANN mixed,deep_learning,303,11,0,0,0,0.09090909090909091,1
+Logits,direct,How does the softmax function normalize logits?,deep_learning,222,TF-IDF,deep_learning,246,17,0,0,0,0.058823529411764705,1
+Logits,direct,How does the softmax function normalize logits?,deep_learning,222,BM25,deep_learning,246,10,0,0,0,0.1,1
+Logits,direct,How does the softmax function normalize logits?,deep_learning,222,MiniLM,deep_learning,222,1,1,1,1,1.0,1
+Logits,direct,How does the softmax function normalize logits?,deep_learning,222,Hybrid,deep_learning,2459,2,0,1,1,0.5,1
+Logits,direct,How does the softmax function normalize logits?,deep_learning,222,ANN random,deep_learning,222,1,1,1,1,1.0,1
+Logits,direct,How does the softmax function normalize logits?,deep_learning,222,ANN mixed,deep_learning,222,1,1,1,1,1.0,1
+Logits,paraphrase,How do I turn arbitrary class scores into positive probabilities without changing their order?,deep_learning,222,TF-IDF,deep_learning,820,0,0,0,0,0.0,0
+Logits,paraphrase,How do I turn arbitrary class scores into positive probabilities without changing their order?,deep_learning,222,BM25,deep_learning,252,0,0,0,0,0.0,0
+Logits,paraphrase,How do I turn arbitrary class scores into positive probabilities without changing their order?,deep_learning,222,MiniLM,deep_learning,221,11,0,0,0,0.09090909090909091,1
+Logits,paraphrase,How do I turn arbitrary class scores into positive probabilities without changing their order?,deep_learning,222,Hybrid,deep_learning,252,8,0,0,0,0.125,1
+Logits,paraphrase,How do I turn arbitrary class scores into positive probabilities without changing their order?,deep_learning,222,ANN random,deep_learning,252,8,0,0,0,0.125,1
+Logits,paraphrase,How do I turn arbitrary class scores into positive probabilities without changing their order?,deep_learning,222,ANN mixed,deep_learning,247,7,0,0,0,0.14285714285714285,1
+Logits,scenario,"My classifier returns 1.0, 2.2 and 0.3. How can I turn those three scores into a probability distribution?",deep_learning,222,TF-IDF,deep_learning,314,2,0,1,1,0.5,1
+Logits,scenario,"My classifier returns 1.0, 2.2 and 0.3. How can I turn those three scores into a probability distribution?",deep_learning,222,BM25,deep_learning,222,1,1,1,1,1.0,1
+Logits,scenario,"My classifier returns 1.0, 2.2 and 0.3. How can I turn those three scores into a probability distribution?",deep_learning,222,MiniLM,deep_learning,253,0,0,0,0,0.0,0
+Logits,scenario,"My classifier returns 1.0, 2.2 and 0.3. How can I turn those three scores into a probability distribution?",deep_learning,222,Hybrid,deep_learning,222,1,1,1,1,1.0,1
+Logits,scenario,"My classifier returns 1.0, 2.2 and 0.3. How can I turn those three scores into a probability distribution?",deep_learning,222,ANN random,deep_learning,222,1,1,1,1,1.0,1
+Logits,scenario,"My classifier returns 1.0, 2.2 and 0.3. How can I turn those three scores into a probability distribution?",deep_learning,222,ANN mixed,deep_learning,222,1,1,1,1,1.0,1
+Small derivatives,direct,Why do sigmoid derivatives lead to vanishing gradients across layers?,deep_learning,282,TF-IDF,deep_learning,282,1,1,1,1,1.0,1
+Small derivatives,direct,Why do sigmoid derivatives lead to vanishing gradients across layers?,deep_learning,282,BM25,deep_learning,282,1,1,1,1,1.0,1
+Small derivatives,direct,Why do sigmoid derivatives lead to vanishing gradients across layers?,deep_learning,282,MiniLM,deep_learning,678,8,0,0,0,0.125,1
+Small derivatives,direct,Why do sigmoid derivatives lead to vanishing gradients across layers?,deep_learning,282,Hybrid,deep_learning,282,1,1,1,1,1.0,1
+Small derivatives,direct,Why do sigmoid derivatives lead to vanishing gradients across layers?,deep_learning,282,ANN random,deep_learning,282,1,1,1,1,1.0,1
+Small derivatives,direct,Why do sigmoid derivatives lead to vanishing gradients across layers?,deep_learning,282,ANN mixed,deep_learning,282,1,1,1,1,1.0,1
+Small derivatives,paraphrase,What happens when backpropagation repeatedly multiplies by factors at most one quarter?,deep_learning,282,TF-IDF,deep_learning,2031,0,0,0,0,0.0,0
+Small derivatives,paraphrase,What happens when backpropagation repeatedly multiplies by factors at most one quarter?,deep_learning,282,BM25,deep_learning,2031,0,0,0,0,0.0,0
+Small derivatives,paraphrase,What happens when backpropagation repeatedly multiplies by factors at most one quarter?,deep_learning,282,MiniLM,deep_learning,2142,0,0,0,0,0.0,0
+Small derivatives,paraphrase,What happens when backpropagation repeatedly multiplies by factors at most one quarter?,deep_learning,282,Hybrid,deep_learning,2031,0,0,0,0,0.0,0
+Small derivatives,paraphrase,What happens when backpropagation repeatedly multiplies by factors at most one quarter?,deep_learning,282,ANN random,deep_learning,2031,0,0,0,0,0.0,0
+Small derivatives,paraphrase,What happens when backpropagation repeatedly multiplies by factors at most one quarter?,deep_learning,282,ANN mixed,deep_learning,2031,0,0,0,0,0.0,0
+Small derivatives,scenario,I stacked many sigmoid layers and the earliest weights barely change. What about the derivative explains this?,deep_learning,282,TF-IDF,deep_learning,281,5,0,0,1,0.2,1
+Small derivatives,scenario,I stacked many sigmoid layers and the earliest weights barely change. What about the derivative explains this?,deep_learning,282,BM25,deep_learning,483,3,0,1,1,0.3333333333333333,1
+Small derivatives,scenario,I stacked many sigmoid layers and the earliest weights barely change. What about the derivative explains this?,deep_learning,282,MiniLM,deep_learning,2118,0,0,0,0,0.0,0
+Small derivatives,scenario,I stacked many sigmoid layers and the earliest weights barely change. What about the derivative explains this?,deep_learning,282,Hybrid,deep_learning,497,3,0,1,1,0.3333333333333333,1
+Small derivatives,scenario,I stacked many sigmoid layers and the earliest weights barely change. What about the derivative explains this?,deep_learning,282,ANN random,deep_learning,497,2,0,1,1,0.5,1
+Small derivatives,scenario,I stacked many sigmoid layers and the earliest weights barely change. What about the derivative explains this?,deep_learning,282,ANN mixed,deep_learning,2118,11,0,0,0,0.09090909090909091,1
+Dropout,direct,What does dropout do during training and at test time?,deep_learning,316,TF-IDF,deep_learning,322,5,0,0,1,0.2,1
+Dropout,direct,What does dropout do during training and at test time?,deep_learning,316,BM25,deep_learning,322,3,0,1,1,0.3333333333333333,1
+Dropout,direct,What does dropout do during training and at test time?,deep_learning,316,MiniLM,deep_learning,321,6,0,0,0,0.16666666666666666,1
+Dropout,direct,What does dropout do during training and at test time?,deep_learning,316,Hybrid,deep_learning,322,3,0,1,1,0.3333333333333333,1
+Dropout,direct,What does dropout do during training and at test time?,deep_learning,316,ANN random,deep_learning,322,2,0,1,1,0.5,1
+Dropout,direct,What does dropout do during training and at test time?,deep_learning,316,ANN mixed,deep_learning,322,2,0,1,1,0.5,1
+Dropout,paraphrase,Which regularizer temporarily turns off random hidden units and then restores the whole network for inference?,deep_learning,316,TF-IDF,deep_learning,282,0,0,0,0,0.0,0
+Dropout,paraphrase,Which regularizer temporarily turns off random hidden units and then restores the whole network for inference?,deep_learning,316,BM25,deep_learning,282,0,0,0,0,0.0,0
+Dropout,paraphrase,Which regularizer temporarily turns off random hidden units and then restores the whole network for inference?,deep_learning,316,MiniLM,deep_learning,316,1,1,1,1,1.0,1
+Dropout,paraphrase,Which regularizer temporarily turns off random hidden units and then restores the whole network for inference?,deep_learning,316,Hybrid,deep_learning,511,3,0,1,1,0.3333333333333333,1
+Dropout,paraphrase,Which regularizer temporarily turns off random hidden units and then restores the whole network for inference?,deep_learning,316,ANN random,deep_learning,511,7,0,0,0,0.14285714285714285,1
+Dropout,paraphrase,Which regularizer temporarily turns off random hidden units and then restores the whole network for inference?,deep_learning,316,ANN mixed,deep_learning,498,2,0,1,1,0.5,1
+Dropout,scenario,I want neurons to learn useful features without depending on specific partners. What can I switch off on each training pass?,deep_learning,316,TF-IDF,psychology,167,10,0,0,0,0.1,1
+Dropout,scenario,I want neurons to learn useful features without depending on specific partners. What can I switch off on each training pass?,deep_learning,316,BM25,psychology,167,3,0,1,1,0.3333333333333333,1
+Dropout,scenario,I want neurons to learn useful features without depending on specific partners. What can I switch off on each training pass?,deep_learning,316,MiniLM,deep_learning,316,1,1,1,1,1.0,1
+Dropout,scenario,I want neurons to learn useful features without depending on specific partners. What can I switch off on each training pass?,deep_learning,316,Hybrid,psychology,167,2,0,1,1,0.5,1
+Dropout,scenario,I want neurons to learn useful features without depending on specific partners. What can I switch off on each training pass?,deep_learning,316,ANN random,deep_learning,316,1,1,1,1,1.0,1
+Dropout,scenario,I want neurons to learn useful features without depending on specific partners. What can I switch off on each training pass?,deep_learning,316,ANN mixed,deep_learning,1375,5,0,0,1,0.2,1
+Spatial reduction,direct,How does stride affect spatial resolution for a padded convolution?,deep_learning,444,TF-IDF,deep_learning,1531,4,0,0,1,0.25,1
+Spatial reduction,direct,How does stride affect spatial resolution for a padded convolution?,deep_learning,444,BM25,deep_learning,443,4,0,0,1,0.25,1
+Spatial reduction,direct,How does stride affect spatial resolution for a padded convolution?,deep_learning,444,MiniLM,deep_learning,457,6,0,0,0,0.16666666666666666,1
+Spatial reduction,direct,How does stride affect spatial resolution for a padded convolution?,deep_learning,444,Hybrid,deep_learning,443,4,0,0,1,0.25,1
+Spatial reduction,direct,How does stride affect spatial resolution for a padded convolution?,deep_learning,444,ANN random,deep_learning,443,2,0,1,1,0.5,1
+Spatial reduction,direct,How does stride affect spatial resolution for a padded convolution?,deep_learning,444,ANN mixed,deep_learning,443,3,0,1,1,0.3333333333333333,1
+Spatial reduction,paraphrase,What happens to the image dimensions when a filter jumps two positions at each step?,deep_learning,444,TF-IDF,deep_learning,1739,0,0,0,0,0.0,0
+Spatial reduction,paraphrase,What happens to the image dimensions when a filter jumps two positions at each step?,deep_learning,444,BM25,deep_learning,1924,0,0,0,0,0.0,0
+Spatial reduction,paraphrase,What happens to the image dimensions when a filter jumps two positions at each step?,deep_learning,444,MiniLM,deep_learning,443,10,0,0,0,0.1,1
+Spatial reduction,paraphrase,What happens to the image dimensions when a filter jumps two positions at each step?,deep_learning,444,Hybrid,deep_learning,3139,0,0,0,0,0.0,0
+Spatial reduction,paraphrase,What happens to the image dimensions when a filter jumps two positions at each step?,deep_learning,444,ANN random,deep_learning,3139,0,0,0,0,0.0,0
+Spatial reduction,paraphrase,What happens to the image dimensions when a filter jumps two positions at each step?,deep_learning,444,ANN mixed,deep_learning,443,0,0,0,0,0.0,0
+Spatial reduction,scenario,I use a three by three kernel with padding one on an eight by eight image. Which stride halves both output dimensions?,deep_learning,444,TF-IDF,deep_learning,444,1,1,1,1,1.0,1
+Spatial reduction,scenario,I use a three by three kernel with padding one on an eight by eight image. Which stride halves both output dimensions?,deep_learning,444,BM25,deep_learning,444,1,1,1,1,1.0,1
+Spatial reduction,scenario,I use a three by three kernel with padding one on an eight by eight image. Which stride halves both output dimensions?,deep_learning,444,MiniLM,deep_learning,444,1,1,1,1,1.0,1
+Spatial reduction,scenario,I use a three by three kernel with padding one on an eight by eight image. Which stride halves both output dimensions?,deep_learning,444,Hybrid,deep_learning,444,1,1,1,1,1.0,1
+Spatial reduction,scenario,I use a three by three kernel with padding one on an eight by eight image. Which stride halves both output dimensions?,deep_learning,444,ANN random,deep_learning,444,1,1,1,1,1.0,1
+Spatial reduction,scenario,I use a three by three kernel with padding one on an eight by eight image. Which stride halves both output dimensions?,deep_learning,444,ANN mixed,deep_learning,444,1,1,1,1,1.0,1
+Normalization,direct,Why does layer normalization work the same at different batch sizes?,deep_learning,506,TF-IDF,deep_learning,498,6,0,0,0,0.16666666666666666,1
+Normalization,direct,Why does layer normalization work the same at different batch sizes?,deep_learning,506,BM25,deep_learning,498,4,0,0,1,0.25,1
+Normalization,direct,Why does layer normalization work the same at different batch sizes?,deep_learning,506,MiniLM,deep_learning,505,6,0,0,0,0.16666666666666666,1
+Normalization,direct,Why does layer normalization work the same at different batch sizes?,deep_learning,506,Hybrid,deep_learning,505,9,0,0,0,0.1111111111111111,1
+Normalization,direct,Why does layer normalization work the same at different batch sizes?,deep_learning,506,ANN random,deep_learning,507,8,0,0,0,0.125,1
+Normalization,direct,Why does layer normalization work the same at different batch sizes?,deep_learning,506,ANN mixed,deep_learning,507,7,0,0,0,0.14285714285714285,1
+Normalization,paraphrase,Which normalization method avoids running statistics by using just one example at a time?,deep_learning,506,TF-IDF,deep_learning,505,4,0,0,1,0.25,1
+Normalization,paraphrase,Which normalization method avoids running statistics by using just one example at a time?,deep_learning,506,BM25,deep_learning,505,3,0,1,1,0.3333333333333333,1
+Normalization,paraphrase,Which normalization method avoids running statistics by using just one example at a time?,deep_learning,506,MiniLM,deep_learning,505,4,0,0,1,0.25,1
+Normalization,paraphrase,Which normalization method avoids running statistics by using just one example at a time?,deep_learning,506,Hybrid,deep_learning,505,3,0,1,1,0.3333333333333333,1
+Normalization,paraphrase,Which normalization method avoids running statistics by using just one example at a time?,deep_learning,506,ANN random,deep_learning,500,3,0,1,1,0.3333333333333333,1
+Normalization,paraphrase,Which normalization method avoids running statistics by using just one example at a time?,deep_learning,506,ANN mixed,deep_learning,500,4,0,0,1,0.25,1
+Normalization,scenario,My batch sometimes contains a single example. Which normalization behaves the same during training and prediction?,deep_learning,506,TF-IDF,deep_learning,506,1,1,1,1,1.0,1
+Normalization,scenario,My batch sometimes contains a single example. Which normalization behaves the same during training and prediction?,deep_learning,506,BM25,deep_learning,506,1,1,1,1,1.0,1
+Normalization,scenario,My batch sometimes contains a single example. Which normalization behaves the same during training and prediction?,deep_learning,506,MiniLM,deep_learning,505,8,0,0,0,0.125,1
+Normalization,scenario,My batch sometimes contains a single example. Which normalization behaves the same during training and prediction?,deep_learning,506,Hybrid,deep_learning,505,4,0,0,1,0.25,1
+Normalization,scenario,My batch sometimes contains a single example. Which normalization behaves the same during training and prediction?,deep_learning,506,ANN random,deep_learning,506,1,1,1,1,1.0,1
+Normalization,scenario,My batch sometimes contains a single example. Which normalization behaves the same during training and prediction?,deep_learning,506,ANN mixed,deep_learning,506,1,1,1,1,1.0,1
+Gradient spikes,direct,How does gradient clipping handle spikes in an unrolled RNN?,deep_learning,631,TF-IDF,deep_learning,649,10,0,0,0,0.1,1
+Gradient spikes,direct,How does gradient clipping handle spikes in an unrolled RNN?,deep_learning,631,BM25,deep_learning,649,5,0,0,1,0.2,1
+Gradient spikes,direct,How does gradient clipping handle spikes in an unrolled RNN?,deep_learning,631,MiniLM,deep_learning,649,7,0,0,0,0.14285714285714285,1
+Gradient spikes,direct,How does gradient clipping handle spikes in an unrolled RNN?,deep_learning,631,Hybrid,deep_learning,649,15,0,0,0,0.06666666666666667,1
+Gradient spikes,direct,How does gradient clipping handle spikes in an unrolled RNN?,deep_learning,631,ANN random,deep_learning,649,16,0,0,0,0.0625,1
+Gradient spikes,direct,How does gradient clipping handle spikes in an unrolled RNN?,deep_learning,631,ANN mixed,deep_learning,649,12,0,0,0,0.08333333333333333,1
+Gradient spikes,paraphrase,How can I limit an occasional oversized update without reducing every learning step?,deep_learning,631,TF-IDF,deep_learning,718,0,0,0,0,0.0,0
+Gradient spikes,paraphrase,How can I limit an occasional oversized update without reducing every learning step?,deep_learning,631,BM25,deep_learning,1340,0,0,0,0,0.0,0
+Gradient spikes,paraphrase,How can I limit an occasional oversized update without reducing every learning step?,deep_learning,631,MiniLM,deep_learning,1271,0,0,0,0,0.0,0
+Gradient spikes,paraphrase,How can I limit an occasional oversized update without reducing every learning step?,deep_learning,631,Hybrid,deep_learning,1340,0,0,0,0,0.0,0
+Gradient spikes,paraphrase,How can I limit an occasional oversized update without reducing every learning step?,deep_learning,631,ANN random,deep_learning,648,0,0,0,0,0.0,0
+Gradient spikes,paraphrase,How can I limit an occasional oversized update without reducing every learning step?,deep_learning,631,ANN mixed,deep_learning,1271,0,0,0,0,0.0,0
+Gradient spikes,scenario,One extreme gradient undoes dozens of steps in my recurrent model. What can I cap while keeping my learning rate?,deep_learning,631,TF-IDF,deep_learning,2826,12,0,0,0,0.08333333333333333,1
+Gradient spikes,scenario,One extreme gradient undoes dozens of steps in my recurrent model. What can I cap while keeping my learning rate?,deep_learning,631,BM25,deep_learning,543,10,0,0,0,0.1,1
+Gradient spikes,scenario,One extreme gradient undoes dozens of steps in my recurrent model. What can I cap while keeping my learning rate?,deep_learning,631,MiniLM,deep_learning,649,11,0,0,0,0.09090909090909091,1
+Gradient spikes,scenario,One extreme gradient undoes dozens of steps in my recurrent model. What can I cap while keeping my learning rate?,deep_learning,631,Hybrid,deep_learning,392,3,0,1,1,0.3333333333333333,1
+Gradient spikes,scenario,One extreme gradient undoes dozens of steps in my recurrent model. What can I cap while keeping my learning rate?,deep_learning,631,ANN random,deep_learning,392,3,0,1,1,0.3333333333333333,1
+Gradient spikes,scenario,One extreme gradient undoes dozens of steps in my recurrent model. What can I cap while keeping my learning rate?,deep_learning,631,ANN mixed,deep_learning,649,11,0,0,0,0.09090909090909091,1
+Attention scaling,direct,Why is the dot product scaled in attention at initialization?,deep_learning,789,TF-IDF,deep_learning,60,5,0,0,1,0.2,1
+Attention scaling,direct,Why is the dot product scaled in attention at initialization?,deep_learning,789,BM25,deep_learning,60,3,0,1,1,0.3333333333333333,1
+Attention scaling,direct,Why is the dot product scaled in attention at initialization?,deep_learning,789,MiniLM,deep_learning,872,14,0,0,0,0.07142857142857142,1
+Attention scaling,direct,Why is the dot product scaled in attention at initialization?,deep_learning,789,Hybrid,deep_learning,60,5,0,0,1,0.2,1
+Attention scaling,direct,Why is the dot product scaled in attention at initialization?,deep_learning,789,ANN random,deep_learning,60,2,0,1,1,0.5,1
+Attention scaling,direct,Why is the dot product scaled in attention at initialization?,deep_learning,789,ANN mixed,deep_learning,60,2,0,1,1,0.5,1
+Attention scaling,paraphrase,What prevents the softmax from saturating when the query and key dimension grows?,deep_learning,789,TF-IDF,deep_learning,789,1,1,1,1,1.0,1
+Attention scaling,paraphrase,What prevents the softmax from saturating when the query and key dimension grows?,deep_learning,789,BM25,deep_learning,789,1,1,1,1,1.0,1
+Attention scaling,paraphrase,What prevents the softmax from saturating when the query and key dimension grows?,deep_learning,789,MiniLM,deep_learning,793,0,0,0,0,0.0,0
+Attention scaling,paraphrase,What prevents the softmax from saturating when the query and key dimension grows?,deep_learning,789,Hybrid,deep_learning,793,5,0,0,1,0.2,1
+Attention scaling,paraphrase,What prevents the softmax from saturating when the query and key dimension grows?,deep_learning,789,ANN random,deep_learning,789,1,1,1,1,1.0,1
+Attention scaling,paraphrase,What prevents the softmax from saturating when the query and key dimension grows?,deep_learning,789,ANN mixed,deep_learning,789,1,1,1,1,1.0,1
+Attention scaling,scenario,My attention scores become too extreme with wide keys. Why divide by the square root of the dimension?,deep_learning,789,TF-IDF,deep_learning,1968,0,0,0,0,0.0,0
+Attention scaling,scenario,My attention scores become too extreme with wide keys. Why divide by the square root of the dimension?,deep_learning,789,BM25,deep_learning,2068,0,0,0,0,0.0,0
+Attention scaling,scenario,My attention scores become too extreme with wide keys. Why divide by the square root of the dimension?,deep_learning,789,MiniLM,deep_learning,1968,19,0,0,0,0.05263157894736842,1
+Attention scaling,scenario,My attention scores become too extreme with wide keys. Why divide by the square root of the dimension?,deep_learning,789,Hybrid,deep_learning,1968,0,0,0,0,0.0,0
+Attention scaling,scenario,My attention scores become too extreme with wide keys. Why divide by the square root of the dimension?,deep_learning,789,ANN random,deep_learning,2068,0,0,0,0,0.0,0
+Attention scaling,scenario,My attention scores become too extreme with wide keys. Why divide by the square root of the dimension?,deep_learning,789,ANN mixed,deep_learning,801,0,0,0,0,0.0,0
+Future tokens,direct,Which keys are allowed by a causal attention mask?,deep_learning,794,TF-IDF,deep_learning,795,9,0,0,0,0.1111111111111111,1
+Future tokens,direct,Which keys are allowed by a causal attention mask?,deep_learning,794,BM25,deep_learning,795,18,0,0,0,0.05555555555555555,1
+Future tokens,direct,Which keys are allowed by a causal attention mask?,deep_learning,794,MiniLM,deep_learning,821,0,0,0,0,0.0,0
+Future tokens,direct,Which keys are allowed by a causal attention mask?,deep_learning,794,Hybrid,deep_learning,845,0,0,0,0,0.0,0
+Future tokens,direct,Which keys are allowed by a causal attention mask?,deep_learning,794,ANN random,deep_learning,795,0,0,0,0,0.0,0
+Future tokens,direct,Which keys are allowed by a causal attention mask?,deep_learning,794,ANN mixed,deep_learning,795,0,0,0,0,0.0,0
+Future tokens,paraphrase,How do we stop a sequence position from attending to future tokens?,deep_learning,794,TF-IDF,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,paraphrase,How do we stop a sequence position from attending to future tokens?,deep_learning,794,BM25,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,paraphrase,How do we stop a sequence position from attending to future tokens?,deep_learning,794,MiniLM,deep_learning,628,0,0,0,0,0.0,0
+Future tokens,paraphrase,How do we stop a sequence position from attending to future tokens?,deep_learning,794,Hybrid,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,paraphrase,How do we stop a sequence position from attending to future tokens?,deep_learning,794,ANN random,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,paraphrase,How do we stop a sequence position from attending to future tokens?,deep_learning,794,ANN mixed,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,scenario,My decoder can peek at tomorrow's token during training. What triangular restriction would prevent that?,deep_learning,794,TF-IDF,deep_learning,978,0,0,0,0,0.0,0
+Future tokens,scenario,My decoder can peek at tomorrow's token during training. What triangular restriction would prevent that?,deep_learning,794,BM25,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,scenario,My decoder can peek at tomorrow's token during training. What triangular restriction would prevent that?,deep_learning,794,MiniLM,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,scenario,My decoder can peek at tomorrow's token during training. What triangular restriction would prevent that?,deep_learning,794,Hybrid,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,scenario,My decoder can peek at tomorrow's token during training. What triangular restriction would prevent that?,deep_learning,794,ANN random,deep_learning,911,0,0,0,0,0.0,0
+Future tokens,scenario,My decoder can peek at tomorrow's token during training. What triangular restriction would prevent that?,deep_learning,794,ANN mixed,deep_learning,2670,0,0,0,0,0.0,0
+Target leakage,direct,Why does a bidirectional encoder need a masked language modeling objective instead of ordinary next-token prediction?,deep_learning,913,TF-IDF,deep_learning,1788,4,0,0,1,0.25,1
+Target leakage,direct,Why does a bidirectional encoder need a masked language modeling objective instead of ordinary next-token prediction?,deep_learning,913,BM25,deep_learning,1788,3,0,1,1,0.3333333333333333,1
+Target leakage,direct,Why does a bidirectional encoder need a masked language modeling objective instead of ordinary next-token prediction?,deep_learning,913,MiniLM,deep_learning,1792,6,0,0,0,0.16666666666666666,1
+Target leakage,direct,Why does a bidirectional encoder need a masked language modeling objective instead of ordinary next-token prediction?,deep_learning,913,Hybrid,deep_learning,921,5,0,0,1,0.2,1
+Target leakage,direct,Why does a bidirectional encoder need a masked language modeling objective instead of ordinary next-token prediction?,deep_learning,913,ANN random,deep_learning,921,3,0,1,1,0.3333333333333333,1
+Target leakage,direct,Why does a bidirectional encoder need a masked language modeling objective instead of ordinary next-token prediction?,deep_learning,913,ANN mixed,deep_learning,921,3,0,1,1,0.3333333333333333,1
+Target leakage,paraphrase,Why can a network that sees both directions copy the next word when trained without masking?,deep_learning,913,TF-IDF,deep_learning,1737,0,0,0,0,0.0,0
+Target leakage,paraphrase,Why can a network that sees both directions copy the next word when trained without masking?,deep_learning,913,BM25,deep_learning,1385,0,0,0,0,0.0,0
+Target leakage,paraphrase,Why can a network that sees both directions copy the next word when trained without masking?,deep_learning,913,MiniLM,deep_learning,922,17,0,0,0,0.058823529411764705,1
+Target leakage,paraphrase,Why can a network that sees both directions copy the next word when trained without masking?,deep_learning,913,Hybrid,deep_learning,1977,0,0,0,0,0.0,0
+Target leakage,paraphrase,Why can a network that sees both directions copy the next word when trained without masking?,deep_learning,913,ANN random,deep_learning,1385,0,0,0,0,0.0,0
+Target leakage,paraphrase,Why can a network that sees both directions copy the next word when trained without masking?,deep_learning,913,ANN mixed,deep_learning,922,0,0,0,0,0.0,0
+Target leakage,scenario,I trained a text encoder to predict its next input but it reads the entire sentence. Where is the answer leaking from?,deep_learning,913,TF-IDF,deep_learning,1790,0,0,0,0,0.0,0
+Target leakage,scenario,I trained a text encoder to predict its next input but it reads the entire sentence. Where is the answer leaking from?,deep_learning,913,BM25,deep_learning,1790,0,0,0,0,0.0,0
+Target leakage,scenario,I trained a text encoder to predict its next input but it reads the entire sentence. Where is the answer leaking from?,deep_learning,913,MiniLM,deep_learning,1790,0,0,0,0,0.0,0
+Target leakage,scenario,I trained a text encoder to predict its next input but it reads the entire sentence. Where is the answer leaking from?,deep_learning,913,Hybrid,deep_learning,1790,0,0,0,0,0.0,0
+Target leakage,scenario,I trained a text encoder to predict its next input but it reads the entire sentence. Where is the answer leaking from?,deep_learning,913,ANN random,deep_learning,1790,0,0,0,0,0.0,0
+Target leakage,scenario,I trained a text encoder to predict its next input but it reads the entire sentence. Where is the answer leaking from?,deep_learning,913,ANN mixed,deep_learning,981,0,0,0,0,0.0,0
+Context prediction,direct,How does the continuous bag of words model differ from skip-gram?,deep_learning,1752,TF-IDF,deep_learning,1754,2,0,1,1,0.5,1
+Context prediction,direct,How does the continuous bag of words model differ from skip-gram?,deep_learning,1752,BM25,deep_learning,1752,1,1,1,1,1.0,1
+Context prediction,direct,How does the continuous bag of words model differ from skip-gram?,deep_learning,1752,MiniLM,deep_learning,1752,1,1,1,1,1.0,1
+Context prediction,direct,How does the continuous bag of words model differ from skip-gram?,deep_learning,1752,Hybrid,deep_learning,1752,1,1,1,1,1.0,1
+Context prediction,direct,How does the continuous bag of words model differ from skip-gram?,deep_learning,1752,ANN random,deep_learning,1754,2,0,1,1,0.5,1
+Context prediction,direct,How does the continuous bag of words model differ from skip-gram?,deep_learning,1752,ANN mixed,deep_learning,1754,2,0,1,1,0.5,1
+Context prediction,paraphrase,Which word embedding objective predicts the center word from its neighbors?,deep_learning,1752,TF-IDF,deep_learning,1771,5,0,0,1,0.2,1
+Context prediction,paraphrase,Which word embedding objective predicts the center word from its neighbors?,deep_learning,1752,BM25,deep_learning,1771,3,0,1,1,0.3333333333333333,1
+Context prediction,paraphrase,Which word embedding objective predicts the center word from its neighbors?,deep_learning,1752,MiniLM,deep_learning,1750,4,0,0,1,0.25,1
+Context prediction,paraphrase,Which word embedding objective predicts the center word from its neighbors?,deep_learning,1752,Hybrid,deep_learning,1771,3,0,1,1,0.3333333333333333,1
+Context prediction,paraphrase,Which word embedding objective predicts the center word from its neighbors?,deep_learning,1752,ANN random,deep_learning,1771,3,0,1,1,0.3333333333333333,1
+Context prediction,paraphrase,Which word embedding objective predicts the center word from its neighbors?,deep_learning,1752,ANN mixed,deep_learning,1771,8,0,0,0,0.125,1
+Context prediction,scenario,I give a network the words surrounding a missing middle word. Which of the two Word2Vec objectives am I using?,deep_learning,1752,TF-IDF,deep_learning,1754,6,0,0,0,0.16666666666666666,1
+Context prediction,scenario,I give a network the words surrounding a missing middle word. Which of the two Word2Vec objectives am I using?,deep_learning,1752,BM25,deep_learning,1754,4,0,0,1,0.25,1
+Context prediction,scenario,I give a network the words surrounding a missing middle word. Which of the two Word2Vec objectives am I using?,deep_learning,1752,MiniLM,deep_learning,1754,2,0,1,1,0.5,1
+Context prediction,scenario,I give a network the words surrounding a missing middle word. Which of the two Word2Vec objectives am I using?,deep_learning,1752,Hybrid,deep_learning,1754,2,0,1,1,0.5,1
+Context prediction,scenario,I give a network the words surrounding a missing middle word. Which of the two Word2Vec objectives am I using?,deep_learning,1752,ANN random,deep_learning,1754,5,0,0,1,0.2,1
+Context prediction,scenario,I give a network the words surrounding a missing middle word. Which of the two Word2Vec objectives am I using?,deep_learning,1752,ANN mixed,deep_learning,1754,3,0,1,1,0.3333333333333333,1
+Frequent words,direct,Why use subsampling for high-frequency words in Word2Vec?,deep_learning,1759,TF-IDF,deep_learning,1760,2,0,1,1,0.5,1
+Frequent words,direct,Why use subsampling for high-frequency words in Word2Vec?,deep_learning,1759,BM25,deep_learning,1760,2,0,1,1,0.5,1
+Frequent words,direct,Why use subsampling for high-frequency words in Word2Vec?,deep_learning,1759,MiniLM,deep_learning,1760,4,0,0,1,0.25,1
+Frequent words,direct,Why use subsampling for high-frequency words in Word2Vec?,deep_learning,1759,Hybrid,deep_learning,1760,2,0,1,1,0.5,1
+Frequent words,direct,Why use subsampling for high-frequency words in Word2Vec?,deep_learning,1759,ANN random,deep_learning,1760,3,0,1,1,0.3333333333333333,1
+Frequent words,direct,Why use subsampling for high-frequency words in Word2Vec?,deep_learning,1759,ANN mixed,deep_learning,1760,6,0,0,0,0.16666666666666666,1
+Frequent words,paraphrase,Why can words occurring in nearly every context provide little learning signal?,deep_learning,1759,TF-IDF,deep_learning,1761,10,0,0,0,0.1,1
+Frequent words,paraphrase,Why can words occurring in nearly every context provide little learning signal?,deep_learning,1759,BM25,psychology,397,2,0,1,1,0.5,1
+Frequent words,paraphrase,Why can words occurring in nearly every context provide little learning signal?,deep_learning,1759,MiniLM,deep_learning,1784,5,0,0,1,0.2,1
+Frequent words,paraphrase,Why can words occurring in nearly every context provide little learning signal?,deep_learning,1759,Hybrid,deep_learning,1759,1,1,1,1,1.0,1
+Frequent words,paraphrase,Why can words occurring in nearly every context provide little learning signal?,deep_learning,1759,ANN random,deep_learning,1759,1,1,1,1,1.0,1
+Frequent words,paraphrase,Why can words occurring in nearly every context provide little learning signal?,deep_learning,1759,ANN mixed,psychology,476,6,0,0,0,0.16666666666666666,1
+Frequent words,scenario,My context windows are dominated by words like the and in. Why would dropping some of them help?,deep_learning,1759,TF-IDF,deep_learning,1761,12,0,0,0,0.08333333333333333,1
+Frequent words,scenario,My context windows are dominated by words like the and in. Why would dropping some of them help?,deep_learning,1759,BM25,deep_learning,1771,4,0,0,1,0.25,1
+Frequent words,scenario,My context windows are dominated by words like the and in. Why would dropping some of them help?,deep_learning,1759,MiniLM,deep_learning,618,4,0,0,1,0.25,1
+Frequent words,scenario,My context windows are dominated by words like the and in. Why would dropping some of them help?,deep_learning,1759,Hybrid,deep_learning,1771,2,0,1,1,0.5,1
+Frequent words,scenario,My context windows are dominated by words like the and in. Why would dropping some of them help?,deep_learning,1759,ANN random,deep_learning,1771,2,0,1,1,0.5,1
+Frequent words,scenario,My context windows are dominated by words like the and in. Why would dropping some of them help?,deep_learning,1759,ANN mixed,deep_learning,1771,2,0,1,1,0.5,1
+Token uncertainty,direct,How is perplexity related to the geometric mean of token probabilities?,deep_learning,2668,TF-IDF,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,direct,How is perplexity related to the geometric mean of token probabilities?,deep_learning,2668,BM25,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,direct,How is perplexity related to the geometric mean of token probabilities?,deep_learning,2668,MiniLM,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,direct,How is perplexity related to the geometric mean of token probabilities?,deep_learning,2668,Hybrid,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,direct,How is perplexity related to the geometric mean of token probabilities?,deep_learning,2668,ANN random,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,direct,How is perplexity related to the geometric mean of token probabilities?,deep_learning,2668,ANN mixed,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,paraphrase,Which measure expresses a language model's uncertainty as an effective branching factor?,deep_learning,2668,TF-IDF,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,paraphrase,Which measure expresses a language model's uncertainty as an effective branching factor?,deep_learning,2668,BM25,deep_learning,616,2,0,1,1,0.5,1
+Token uncertainty,paraphrase,Which measure expresses a language model's uncertainty as an effective branching factor?,deep_learning,2668,MiniLM,deep_learning,616,5,0,0,1,0.2,1
+Token uncertainty,paraphrase,Which measure expresses a language model's uncertainty as an effective branching factor?,deep_learning,2668,Hybrid,deep_learning,616,2,0,1,1,0.5,1
+Token uncertainty,paraphrase,Which measure expresses a language model's uncertainty as an effective branching factor?,deep_learning,2668,ANN random,deep_learning,616,2,0,1,1,0.5,1
+Token uncertainty,paraphrase,Which measure expresses a language model's uncertainty as an effective branching factor?,deep_learning,2668,ANN mixed,deep_learning,616,3,0,1,1,0.3333333333333333,1
+Token uncertainty,scenario,I have probabilities assigned to each observed word. What does the reciprocal of their geometric average tell me?,deep_learning,2668,TF-IDF,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,scenario,I have probabilities assigned to each observed word. What does the reciprocal of their geometric average tell me?,deep_learning,2668,BM25,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,scenario,I have probabilities assigned to each observed word. What does the reciprocal of their geometric average tell me?,deep_learning,2668,MiniLM,deep_learning,1773,0,0,0,0,0.0,0
+Token uncertainty,scenario,I have probabilities assigned to each observed word. What does the reciprocal of their geometric average tell me?,deep_learning,2668,Hybrid,deep_learning,616,7,0,0,0,0.14285714285714285,1
+Token uncertainty,scenario,I have probabilities assigned to each observed word. What does the reciprocal of their geometric average tell me?,deep_learning,2668,ANN random,deep_learning,2668,1,1,1,1,1.0,1
+Token uncertainty,scenario,I have probabilities assigned to each observed word. What does the reciprocal of their geometric average tell me?,deep_learning,2668,ANN mixed,deep_learning,2665,3,0,1,1,0.3333333333333333,1
