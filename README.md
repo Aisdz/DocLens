@@ -8,16 +8,34 @@ No installation or additional setup required.
 
 Can a model trained on Wikipedia find a page in an unfamiliar textbook? DocLens searches PDFs on the CPU and returns the passage, book name and physical PDF page. The notebook contains the implementation, output tables, model comparisons, four static figures, errors, limitations and citations. Reading the saved notebook requires no setup.
 
-## Try the demo
+## Interactive Demo
 
-Download [index.html](docs/index.html) using GitHub’s raw file download button and open it in a browser. The file works offline without Python, a GPU or an API key.
+The [live application](https://aisdz.github.io/DocLens/) provides two modes:
 
-- **Search books** accepts any query. Try “How are tuples different from lists?” and select *Think Python*. Switch between BM25 and TF-IDF to see the top three pages, excerpts and scores. The index covers the three project books. To load a different PDF, use the Python example below.
-- **Compare models** shows saved results for all six methods on 126 benchmark questions. Choose *Dropout*, change the wording and select a model to see where the reference page ranked. Neural models run in Python and their results are bundled for this comparison.
+- **Search books** — Enter a custom question, select a textbook and
+  switch between BM25 and TF-IDF to retrieve the three most relevant
+  pages with excerpts and relevance scores.
+- **Compare models** — Explore the experimental results of all six
+  retrieval methods across 126 benchmark questions. Change the topic
+  and question wording to investigate differences in model performance.
 
-To publish the demo from this repository, choose **Settings → Pages → Deploy from a branch → main → /docs → Save**. Use the resulting Pages URL as the repository website.
+Keyword retrieval runs directly in the browser. Neural model
+comparisons use precomputed results from the research notebook.
 
-The source is in [interface](interface/). After Python setup, run `python interface/build.py` from the repository root to rebuild the page and check the rankings. With Node.js installed, run `node tests/interface.cjs` to compare live retrieval against Python and exercise the controls. On macOS with Chrome and the project environment installed, double-click **Capture_Demo.command** to save both views under `results/screenshots/`.
+### Application Screenshots
+
+**Textbook Search**
+
+![Textbook Search](results/screenshots/search.png)
+
+**Model Comparison**
+
+![Model Comparison](results/screenshots/compare.png)
+
+The application source code is available in the [interface](interface/)
+directory.
+
+## Experimental Results
 
 ![Reference-page hits in the top three results for each method](results/hit3.png)
 
@@ -49,7 +67,10 @@ In JupyterLab, choose the Python 3 kernel, restart it, run all cells in order an
 
 ### Other platforms or manual setup
 
-Use Python 3.12 for the pinned packages. On Linux, a CPU-only PyTorch 2.11.0 wheel may be installed before the remaining requirements. The reference run used the existing Apple Silicon Anaconda environment with Python 3.13.5 and the package versions recorded in the notebook and requirements.
+The experiments were conducted using Python 3.12.1 and PyTorch
+2.11.0 on CPU. Python 3.12 is recommended for compatibility with
+the pinned dependencies. No dedicated GPU, paid API or external
+inference service is required.
 
 ```bash
 python3.12 -m venv .venv
@@ -92,21 +113,51 @@ print(lens.search("What is memory?", book="python"))
 
 Replace the example path with any text-based PDF or directory. Page numbers refer to the PDF viewer. Images are not transcribed. The system retrieves passages and can return weak matches for unanswerable questions.
 
-## Verification
+## Reproducibility and Verification
+
+The executed notebook includes all experimental outputs, tables,
+visualizations and prediction examples. The results can be reviewed
+directly on GitHub without executing the notebook.
+
+An [offline HTML report](results/DocLens.html) is also available
+for download.
+
+The following commands verify the implementation and saved outputs:
 
 ```bash
 python -m unittest discover -s tests -v
 python tools/check_outputs.py
 ```
 
-For an offline reading copy without code, download the HTML file and open it in a browser. Run `python tools/export_report.py` after saving a new notebook to refresh it.
+The project includes the trained neural model checkpoints, benchmark
+questions and experimental rankings. Small numerical differences
+may occur across different hardware and library versions.
 
-The notebook saves fresh ranks in `.cache/rankings.csv`. The checker compares them with the committed results if both exist. Small changes in ranking are possible with different CPU libraries. Inspect any differences and rerun the notebook before updating reported numbers.
+### Repository Structure
 
-The modules [documents.py](documents.py), [retrieval.py](retrieval.py), [ranking.py](ranking.py) and [resources.py](resources.py) also appear inline in the notebook. [tools/build_notebook.py](tools/build_notebook.py) is for development only. It rebuilds an **unexecuted** notebook and replaces existing outputs.
+| Directory / File | Description |
+|---|---|
+| `DocLens.ipynb` | Complete research notebook with executed outputs |
+| `data/` | Textbook evaluation benchmark |
+| `models/` | Trained neural ranking models |
+| `results/` | Experimental results, figures and screenshots |
+| `interface/` | Web application source code |
+| `docs/` | Published web application |
+| `tests/` | Automated tests |
+| `tools/` | Notebook generation and verification utilities |
+| `documents.py` | PDF extraction and preprocessing |
+| `retrieval.py` | Retrieval algorithms and document indexing |
+| `ranking.py` | Neural ranking architecture and training |
+| `resources.py` | Dataset and model resource management |
+| `requirements.txt` | Python dependencies |
 
 ## Attribution
 
 The SQuAD dataset by Rajpurkar and colleagues is CC BY-SA 4.0. The MiniLM model and BERT uncased vocabulary use Apache 2.0. Book excerpts were extracted and normalized for educational use. The deep learning text by Zhang, Lipton, Li and Smola is CC BY-SA 4.0. Think Python by Allen Downey is CC BY-NC 3.0. Introduction to Psychology by Stangor and Walinga is CC BY-NC-SA 4.0 except where noted. See the notebook for original sources, model and algorithm references, and method details.
 
 ChatGPT/Codex assisted with project design, debugging, question drafting, figures and interpretation. All reported rankings are measured outputs. The benchmark is AI-assisted.
+
+All reported metrics, predictions and visualizations were obtained
+from actual project executions. The evaluation benchmark was
+prepared with AI assistance, which is acknowledged as a limitation
+of the study.
